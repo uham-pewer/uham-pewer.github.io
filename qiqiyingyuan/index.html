@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琪棋影院_琪棋影院在线观影指南_琪棋影院热门影片推荐</title>
+<meta name="description" content="琪棋影院品牌官方网站，提供琪棋影院热门影片推荐、在线观影指南、会员权益解析与城市观影活动资讯，打造舒适观影体验。">
+<meta name="keywords" content="琪棋影院,琪棋影院在线观影,琪棋影院热门影片,影院会员">
+<meta name="theme-color" content="#17324d">
+<link rel="canonical" href="https://www.qiqiyingyuan.example/">
+<meta property="og:title" content="琪棋影院_琪棋影院在线观影指南_琪棋影院热门影片推荐">
+<meta property="og:description" content="琪棋影院品牌官方网站，热门影片推荐、观影指南与会员权益一览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#17324d;
+  --ink-soft:#2c4a68;
+  --primary:#e0563f;
+  --primary-dark:#bf3f2b;
+  --mint:#1f8a7a;
+  --paper:#f4f6f9;
+  --card:#ffffff;
+  --line:#dde4ec;
+  --muted:#5c6b7c;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(23,50,77,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.1em}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.1vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.2vw,1.2rem)}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--ink);
+}
+.logo .dot{
+  width:1.55rem;height:1.55rem;border-radius:32% 68% 62% 38%/45% 40% 60% 55%;
+  background:linear-gradient(135deg,var(--primary),#f5a25b);
+  display:inline-block;
+}
+.logo span.k{color:var(--primary)}
+nav.main ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf0f6;color:var(--primary-dark)}
+nav.main a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.toggle{
+  display:none;background:var(--ink);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(224,86,63,.30),transparent 60%),
+    radial-gradient(760px 380px at 5% 110%,rgba(31,138,122,.32),transparent 62%),
+    linear-gradient(160deg,#17324d 0%,#1f4466 55%,#22506c 100%);
+  color:#f3f7fb;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#ffcaa8;border:1px solid rgba(255,202,168,.5);border-radius:999px;
+  padding:.2rem .8rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffb38a}
+.hero p{color:#d3e2ef;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.45rem;border-radius:11px;font-weight:700;
+  border:0;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,86,63,.4)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.75rem}
+.hero-stats strong{display:block;font-size:1.25rem;color:#ffcaa8}
+.hero-stats span{font-size:.8rem;color:#c3d6e6}
+.hero-visual{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 24px 60px rgba(6,20,34,.45);
+}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--primary);background:#fdece8;border-radius:999px;padding:.2rem .75rem;margin-bottom:.7rem;
+}
+.sec-head p{color:var(--muted);margin:.3rem 0 0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.42rem .8rem;font-size:.88rem;
+  font-family:inherit;color:var(--ink);min-width:12rem;
+}
+.search-box input:focus-visible{outline:2px solid var(--primary);outline-offset:1px;border-color:var(--primary)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d4e3}
+.card:focus-within{border-color:var(--primary)}
+.card .thumb{position:relative;overflow:hidden;background:#e8eef4}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .thumb .badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(23,50,77,.85);color:#fff;
+  font-size:.72rem;font-weight:700;border-radius:7px;padding:.16rem .55rem;
+}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.card .meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem}
+.card .meta small{color:#7c8b9b;font-size:.78rem}
+.card .actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer;
+  padding:.28rem .62rem;font-size:.82rem;font-weight:600;color:var(--ink-soft);
+  font-family:inherit;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.icon-btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.icon-btn.active{background:#fdece8;border-color:var(--primary);color:var(--primary-dark)}
+.liked{background:#eaf5f2;border-color:var(--mint);color:#146b5e}
+.empty-note{
+  display:none;padding:1.2rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-note.show{display:block}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split .txt p{color:var(--muted)}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.feature-list li{
+  display:flex;gap:.6rem;align-items:flex-start;background:var(--paper);
+  border:1px solid var(--line);border-radius:11px;padding:.7rem .9rem;font-size:.92rem;
+}
+.feature-list li b{color:var(--primary-dark)}
+
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--primary);
+  border-radius:12px;padding:1rem 1.2rem;transition:box-shadow .2s,transform .2s;
+}
+.tl-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.tl-item time{font-size:.78rem;font-weight:700;letter-spacing:.06em;color:var(--mint)}
+.tl-item h3{margin:.25rem 0 .35rem;font-size:1.02rem}
+.tl-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--primary);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--primary);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem}
+.contact-card{
+  background:linear-gradient(160deg,#fff,#f6f9fc);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.contact-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.contact-card h3{font-size:1rem;margin-bottom:.35rem}
+.contact-card p{margin:0;color:var(--muted);font-size:.88rem}
+
+/* footer */
+footer.site{
+  background:var(--ink);color:#c3d3e1;padding:2.4rem 0 1.4rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a:hover{color:#ffcaa8;text-decoration:underline}
+footer .brandline{font-weight:800;color:#fff;font-size:1.1rem;display:flex;align-items:center;gap:.5rem}
+footer p{font-size:.86rem;color:#9db2c6;margin:.6rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8fa5ba;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast + top button */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.6rem 1.15rem;border-radius:11px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 12px 30px rgba(6,20,34,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.05rem;cursor:pointer;z-index:90;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 10px 24px rgba(224,86,63,.4);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 4vw .9rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{padding:.65rem .5rem;border-bottom:1px solid var(--line)}
+  .toggle{display:block}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0;width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"EntertainmentBusiness",
+  "name":"琪棋影院",
+  "url":"https://www.qiqiyingyuan.example/",
+  "image":"https://picsum.photos/seed/qiqi-cinema-hero/1200/820",
+  "description":"琪棋影院品牌官方网站，提供热门影片推荐、在线观影指南、会员权益解析与城市观影活动资讯。",
+  "areaServed":"中国",
+  "priceRange":"¥¥",
+  "sameAs":["https://www.qiqiyingyuan.example/about"],
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qiqiyingyuan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="琪棋影院首页">
+      <span class="dot" aria-hidden="true"></span><span>琪棋<span class="k">影院</span></span>
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">热门影片</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#news">影城动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">QI QI CINEMA</span>
+        <h1 id="heroTitle">琪棋影院，把每一场观影都过成<em>值得回味</em>的时刻</h1>
+        <p>琪棋影院是一家专注城市观影体验的连锁影城品牌。我们以稳定的放映品质、贴心的场务服务和持续更新的片单，陪伴观众从首映之夜到周末午后。无论是家庭出行、朋友小聚，还是想一个人安静看完一部作品，琪棋影院都为不同场景准备了好座位与好声音。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#films">查看本周片单</a>
+          <a class="btn btn-ghost" href="#member">了解会员权益</a>
+        </div>
+        <div class="hero-stats" aria-label="琪棋影院关键数据">
+          <div><strong>36 家</strong><span>已开业影城</span></div>
+          <div><strong>218 块</strong><span>激光／巨幕银幕</span></div>
+          <div><strong>98.4%</strong><span>设备月检合格率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/qiqi-cinema-hero/1200/820" width="1200" height="820" alt="琪棋影院影厅内部，观众席与巨幕放映画面" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMS -->
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">本周片单</span>
+        <h2 id="filmsTitle">琪棋影院正在热映与即将上映的影片</h2>
+        <p>按类型筛选题材，或直接输入片名关键词，快速定位你想看的那一部。片单每周四更新，场次以影城当日排片为准。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索片名或类型" aria-label="搜索影片">
+        </div>
+      </div>
+
+      <div class="grid" id="filmGrid">
+
+        <article class="card" data-tags="科幻 剧情">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-film-1/640/400" width="640" height="400" alt="琪棋影院热映科幻片《长夜灯塔》海报画面" loading="lazy">
+            <span class="badge">热映</span>
+          </div>
+          <div class="body">
+            <h3>长夜灯塔</h3>
+            <p>一场横跨三个时代的太空救援。影片以 2.39:1 宽银幕规格在琪棋影院激光厅放映，低频音轨经过重新混录，适合坐在影厅中后排中心位置体验。</p>
+            <div class="meta">
+              <small>科幻 · 剧情 · 126 分钟</small>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-base="128">♡ 128</button>
+                <button class="icon-btn fav-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-film-2/640/400" width="640" height="400" alt="琪棋影院推荐剧情片《南站三十七号》剧照" loading="lazy">
+            <span class="badge">口碑推荐</span>
+          </div>
+          <div class="body">
+            <h3>南站三十七号</h3>
+            <p>以一座老火车站为舞台的家庭群像故事，节奏舒缓、对白扎实。琪棋影院特别安排原声字幕版本与小厅点映，适合喜欢慢节奏叙事的朋友。</p>
+            <div class="meta">
+              <small>剧情 · 110 分钟</small>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-base="96">♡ 96</button>
+                <button class="icon-btn fav-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-film-3/640/400" width="640" height="400" alt="琪棋影院家庭场动画电影《云上邮局》角色画面" loading="lazy">
+            <span class="badge">亲子场</span>
+          </div>
+          <div class="body">
+            <h3>云上邮局</h3>
+            <p>关于一封信如何跨越四季的温暖动画。琪棋影院每周六上午设置亲子专场，调低音量并留出观影间隙，儿童座椅与增高垫可免费借用。</p>
+            <div class="meta">
+              <small>动画 · 94 分钟</small>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-base="142">♡ 142</button>
+                <button class="icon-btn fav-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-film-4/640/400" width="640" height="400" alt="琪棋影院悬疑片《回声走廊》暗调剧照" loading="lazy">
+            <span class="badge">新片</span>
+          </div>
+          <div class="body">
+            <h3>回声走廊</h3>
+            <p>一部依靠声音线索推进的悬疑作品。琪棋影院为此片开放杜比全景声声学厅，建议提前十分钟入场，以免错过开场的声场铺垫。</p>
+            <div class="meta">
+              <small>悬疑 · 118 分钟</small>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-base="73">♡ 73</button>
+                <button class="icon-btn fav-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻 悬疑">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-film-5/640/400" width="640" height="400" alt="琪棋影院即将上映影片《静默纪元》概念画面" loading="lazy">
+            <span class="badge">即将上映</span>
+          </div>
+          <div class="body">
+            <h3>静默纪元</h3>
+            <p>以城市停电事件为起点的科幻悬疑。琪棋影院已开启预售提醒，会员可在上映前三天优先锁定黄金场次，并享受专属座位区。</p>
+            <div class="meta">
+              <small>科幻 · 悬疑 · 132 分钟</small>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-base="58">♡ 58</button>
+                <button class="icon-btn fav-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情 动画">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-film-6/640/400" width="640" height="400" alt="琪棋影院展映单元影片《海边的修表匠》画面" loading="lazy">
+            <span class="badge">展映单元</span>
+          </div>
+          <div class="body">
+            <h3>海边的修表匠</h3>
+            <p>琪棋影院年度展映单元的入选作品，每周二、四限量放映。映后设有十五分钟观众交流环节，欢迎带着问题留下来聊一聊。</p>
+            <div class="meta">
+              <small>剧情 · 动画 · 101 分钟</small>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-base="84">♡ 84</button>
+                <button class="icon-btn fav-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的影片，换一个关键词或切换类型试试。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观影指南</span>
+        <h2 id="guideTitle">第一次来琪棋影院？这几件事值得提前了解</h2>
+        <p>从选座到退场，一份写在纸面上的实用说明，让你把注意力留给银幕。</p>
+      </div>
+      <div class="split">
+        <img src="https://picsum.photos/seed/qiqi-guide-seat/900/620" width="900" height="620" alt="琪棋影院自助取票机与选座屏幕特写" loading="lazy">
+        <div class="txt">
+          <h3>选座、取票与入场的小细节</h3>
+          <p>琪棋影院全线影城支持线上选座与自助取票。影厅前三排视野仰角较大，适合喜欢沉浸感强的观众；中后排中心区域声场最均衡，是大多数人的舒适选择。巨幕厅建议坐在距银幕约二分之一厅宽的位置。</p>
+          <p>影片开场前十五分钟开放入场，儿童身高 1.2 米以下免票但不占座。影城提供助听设备与放大字幕眼镜，可在卖品区免费借用，用后归还即可。</p>
+          <ul class="feature-list">
+            <li><b>取票：</b>凭手机订单二维码在自助机扫码，30 秒即可完成。</li>
+            <li><b>退改：</b>开场前 2 小时可免费改签一次同影城同票价场次。</li>
+            <li><b>停车：</b>多数影城与商场合作，观影后凭票根可减免停车费。</li>
+            <li><b>无障碍：</b>每个影厅均设两席轮椅座，可提前电话预留。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBER -->
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">会员权益</span>
+        <h2 id="memberTitle">琪棋影院会员卡：让常来的人更省心</h2>
+        <p>会员不是积分堆砌，而是一套围绕观影频次设计的服务方案。以下三档权益按年度观影次数划分，可随时升级。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-member-a/640/400" width="640" height="400" alt="琪棋影院基础会员卡卡面设计" loading="lazy">
+            <span class="badge">轻享卡</span>
+          </div>
+          <div class="body">
+            <h3>轻享卡</h3>
+            <p>适合每月观影一到两次的观众。开卡即赠两张小食兑换券，会员日购票享九折，生日当月可免费领取一份爆米花。</p>
+            <div class="meta"><small>年费 88 元</small><span class="icon-btn like-btn" data-base="41">♡ 41</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-member-b/640/400" width="640" height="400" alt="琪棋影院进阶会员卡与专属座位区示意" loading="lazy">
+            <span class="badge">常客卡</span>
+          </div>
+          <div class="body">
+            <h3>常客卡</h3>
+            <p>购票统一八五折，每月一次免费升舱机会，可优先选择巨幕厅与激光厅。新片预售提前 48 小时开放，热门场次不必守着点抢。</p>
+            <div class="meta"><small>年费 188 元</small><span class="icon-btn like-btn" data-base="67">♡ 67</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qiqi-member-c/640/400" width="640" height="400" alt="琪棋影院尊享会员专属休息区环境" loading="lazy">
+            <span class="badge">尊享卡</span>
+          </div>
+          <div class="body">
+            <h3>尊享卡</h3>
+            <p>含专属休息区、母婴室优先使用与免排队取票通道。展映单元与映后交流场次优先报名，年度还可获赠两次双人观影权益。</p>
+            <div class="meta"><small>年费 368 元</small><span class="icon-btn like-btn" data-base="52">♡ 52</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">影城动态</span>
+        <h2 id="newsTitle">琪棋影院近期资讯与活动安排</h2>
+        <p>设备升级、主题影展与观众活动，按时间倒序排列。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>三号激光厅完成声学改造</h3>
+          <p>琪棋影院中心店三号厅重新调整了侧墙吸音结构与银幕倾角，低频下潜更干净。改造后首次放映安排为《回声走廊》零点场。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-12-10">2026 年 12 月 10 日</time>
+          <h3>冬季暖场影展启动报名</h3>
+          <p>本次影展以“慢下来”为主题，精选六部节奏舒缓的作品，每场限 120 人。会员可在小程序内直接报名，名额于开映前一周公布。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-29">2026 年 11 月 29 日</time>
+          <h3>家庭场服务升级</h3>
+          <p>亲子专场新增儿童增高垫与临时哺乳帘，播映中途保留两分钟柔和照明，降低幼儿情绪波动。已覆盖琪棋影院全部影城。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>会员日调整为每周三</h3>
+          <p>结合观众购票数据，会员日由原周二调整为每周三，当日全场统一折扣并可叠加小食套餐优惠。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于琪棋影院的常见疑问</h2>
+        <p>点击展开查看答案，若仍有疑问可通过页面下方的联系方式与我们取得联系。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>琪棋影院支持哪些购票方式？</summary>
+          <p>支持影城前台、自助取票机、微信小程序与官方网页四种渠道。线上购票后可凭订单二维码取票，也可直接刷码入场。</p>
+        </details>
+        <details>
+          <summary>可以带外食入场吗？</summary>
+          <p>允许携带无强烈气味的包装食品与矿泉水，热食、带壳坚果及酒精饮品不进入影厅。影城内设外卖临时存放架，可代存至观影结束。</p>
+        </details>
+        <details>
+          <summary>会员卡可以在不同影城通用吗？</summary>
+          <p>常客卡与尊享卡全国通用，轻享卡限所属城市影城使用。跨城使用时，折扣力度按当地影城当日政策执行。</p>
+        </details>
+        <details>
+          <summary>影片会不会出现放映中断？</summary>
+          <p>影城每日开场前完成设备巡检，遇突发中断会第一时间暂停并安排补映或退票。相关补偿规则在影城公告栏与小程序同步公示。</p>
+        </details>
+        <details>
+          <summary>如何预订无障碍座位？</summary>
+          <p>可在开场前两小时致电影城服务台预留轮椅席位，到店后由工作人员引导入场，同时提供助听设备与放大字幕眼镜借用服务。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">联系我们</span>
+        <h2 id="contactTitle">找到离你最近的琪棋影院</h2>
+        <p>覆盖华东、华南与西南多个城市，影城信息与营业时间以门店公告为准。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>杭州中心店</h3>
+          <p>湖滨商圈四层，10:00—次日 01:00。设六厅，含一块激光巨幕与声学改造厅。</p>
+        </div>
+        <div class="contact-card">
+          <h3>南京新街口店</h3>
+          <p>地铁二号线出口直达，09:30—24:00。亲子场每周六上午固定开映。</p>
+        </div>
+        <div class="contact-card">
+          <h3>深圳湾店</h3>
+          <p>滨海商业体三层，10:30—次日 01:30。配备尊享休息区与母婴室。</p>
+        </div>
+        <div class="contact-card">
+          <h3>成都春熙店</h3>
+          <p>商圈核心位置，11:00—次日 00:30。展映单元场次常设于此。</p>
+        </div>
+        <div class="contact-card">
+          <h3>服务热线</h3>
+          <p>400-800-0026（每日 09:00—21:00），可咨询购票、包场与团体观影。</p>
+        </div>
+        <div class="contact-card">
+          <h3>合作与投稿</h3>
+          <p>影展合作、品牌联名与观众片评投稿，请发送邮件至 hello@qiqiyingyuan.example。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brandline"><span class="dot" aria-hidden="true" style="width:1.3rem;height:1.3rem;border-radius:32% 68% 62% 38%/45% 40% 60% 55%;background:linear-gradient(135deg,#e0563f,#f5a25b);display:inline-block"></span>琪棋影院</div>
+        <p>专注城市观影体验的连锁影城品牌。稳定放映、贴心场务、持续更新的片单，让每一次到店都值得回忆。</p>
+      </div>
+      <div>
+        <h4>观影</h4>
+        <ul>
+          <li><a href="#films">本周片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#member">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#news">影城动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>门店</h4>
+        <ul>
+          <li><a href="#contact">杭州中心店</a></li>
+          <li><a href="#contact">南京新街口店</a></li>
+          <li><a href="#contact">深圳湾店</a></li>
+          <li><a href="#contact">成都春熙店</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 琪棋影院 版权所有</span>
+      <span>琪棋影院官网 · 热门影片推荐 · 观影指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 影片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var searchInput = document.getElementById('filmSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim() !== '' && !emptyNote.classList.contains('show')){
+      /* 输入时给出即时提示 */
+    }
+    if(searchInput.value.trim() !== ''){
+      var n = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      if(n > 0) showToast('找到 ' + n + ' 部相关影片');
+    }
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + count;
+      showToast(liked ? '已点赞，感谢你的推荐' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入我的收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

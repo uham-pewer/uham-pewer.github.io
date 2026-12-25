@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51瓜子网_瓜子批发行情_休闲炒货团购平台</title>
+<meta name="description" content="51瓜子网是专注瓜子与休闲炒货的采购平台，提供瓜子批发行情、产地直供、团购组货与品质检测服务，服务商超与餐饮客户。">
+<meta name="keywords" content="51瓜子网,瓜子批发行情,休闲炒货团购,瓜子采购平台">
+<meta name="theme-color" content="#0f5132">
+<meta property="og:title" content="51瓜子网_瓜子批发行情_休闲炒货团购平台">
+<meta property="og:description" content="51瓜子网专注瓜子与休闲炒货采购，提供批发行情、产地直供与全程质检服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.pexels.com">
+<style>
+  :root{
+    --brand:#0f5132;
+    --brand-2:#1d7a4c;
+    --brand-3:#2ea36a;
+    --accent:#d9822b;
+    --accent-soft:#fdf3e6;
+    --ink:#16302a;
+    --ink-2:#3d5a51;
+    --line:#dbe8e1;
+    --bg:#f4f9f6;
+    --card:#ffffff;
+    --muted:#6c877d;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(15,81,50,.10);
+    --shadow-sm:0 4px 14px rgba(15,81,50,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.92rem + .25vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.5px}
+  h2{font-size:clamp(1.35rem,1rem + 1.4vw,2.05rem)}
+  h3{font-size:clamp(1.08rem,.95rem + .6vw,1.32rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  ul{margin:0;padding:0;list-style:none}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* ===== 顶部导航 ===== */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,249,246,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;min-height:68px;justify-content:space-between}
+  .logo{
+    font-size:clamp(1.15rem,1rem + .8vw,1.45rem);
+    font-weight:800;color:var(--brand);letter-spacing:1px;
+    display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+  }
+  .logo::before{
+    content:"";width:.85em;height:.85em;border-radius:50% 50% 50% 6px;
+    background:linear-gradient(135deg,var(--brand-2),var(--accent));
+    display:inline-block;transform:rotate(-12deg);
+  }
+  .nav-toggle{
+    display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+    font-size:.95rem;padding:.55rem .95rem;cursor:pointer;font-weight:600;
+  }
+  .nav-list{display:flex;gap:.35rem;align-items:center}
+  .nav-list a{
+    padding:.5rem .85rem;border-radius:10px;font-weight:600;font-size:.95rem;
+    color:var(--ink-2);transition:background .25s,color .25s;
+  }
+  .nav-list a:hover,.nav-list a:focus-visible{background:#e2f2e9;color:var(--brand)}
+  .nav-list a.active{background:var(--brand);color:#fff}
+  .nav-cta{
+    background:var(--accent);color:#fff;border-radius:999px;padding:.55rem 1.15rem;
+    font-weight:700;font-size:.92rem;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s;
+  }
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(217,130,43,.35)}
+
+  /* ===== 首屏 ===== */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 520px at 88% -10%,rgba(46,163,106,.28),transparent 60%),
+      linear-gradient(160deg,#e8f5ee 0%,#f4f9f6 55%,#fdf6ec 100%);
+    padding:clamp(2.4rem,1.2rem + 5vw,4.6rem) 0 clamp(2.2rem,1rem + 4vw,3.6rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .tag{
+    display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;font-weight:700;
+    padding:.3rem .8rem;border-radius:999px;letter-spacing:1px;margin-bottom:1rem;
+  }
+  .hero h1{font-size:clamp(1.7rem,1.15rem + 2.6vw,2.9rem);color:var(--brand);letter-spacing:1px}
+  .hero h1 span{color:var(--accent)}
+  .hero-lead{font-size:clamp(.98rem,.9rem + .35vw,1.12rem);max-width:46ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.2rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border:0;border-radius:12px;cursor:pointer;
+    padding:.8rem 1.5rem;font-size:.96rem;font-weight:700;transition:transform .2s,box-shadow .25s,background .25s;
+  }
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow)}
+  .btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--brand-3);transform:translateY(-2px)}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative;background:#e6f2ea}
+  .hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .hero-badge{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+    border-radius:14px;padding:.65rem 1rem;font-size:.82rem;font-weight:700;color:var(--brand);
+    box-shadow:var(--shadow-sm);max-width:78%;
+  }
+  .stats{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.9rem;
+    margin-top:clamp(1.6rem,4vw,2.6rem);
+  }
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+  .stat b{display:block;font-size:clamp(1.25rem,1rem + 1vw,1.7rem);color:var(--brand-2);letter-spacing:.5px}
+  .stat span{font-size:.86rem;color:var(--muted)}
+
+  /* ===== 通用 section ===== */
+  section{padding:clamp(2.2rem,1.2rem + 3.6vw,4rem) 0}
+  .sec-head{max-width:62ch;margin-bottom:clamp(1.2rem,3vw,2rem)}
+  .sec-head .kicker{
+    color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;
+    text-transform:uppercase;display:block;margin-bottom:.5rem;
+  }
+  .alt-bg{background:linear-gradient(180deg,#ffffff 0%,#f0f7f3 100%)}
+
+  /* ===== 行情卡片 + 筛选 ===== */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem}
+  .chip{
+    background:#fff;border:1.5px solid var(--line);color:var(--ink-2);border-radius:999px;
+    padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+    transition:background .22s,color .22s,border-color .22s,transform .18s;
+  }
+  .chip:hover{transform:translateY(-2px);border-color:var(--brand-3)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{
+    margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;
+    border:1.5px solid var(--line);border-radius:999px;padding:.28rem .35rem .28rem .95rem;
+  }
+  .search-box input{
+    border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);
+    width:12rem;max-width:42vw;outline:none;padding:.3rem 0;
+  }
+  .search-box button{
+    border:0;background:var(--brand-2);color:#fff;border-radius:999px;
+    padding:.35rem .95rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  }
+  .search-box button:hover{background:var(--brand)}
+  .grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .28s,box-shadow .28s,border-color .28s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+  .card-media{aspect-ratio:16/10;overflow:hidden;background:#e6f2ea}
+  .card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .card-media img{transform:scale(1.06)}
+  .card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+  .card-tag{
+    align-self:flex-start;background:var(--accent-soft);color:#9c5a11;
+    font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:6px;margin-bottom:.55rem;
+  }
+  .card h3{margin-bottom:.35rem;color:var(--brand)}
+  .card p{font-size:.9rem;margin-bottom:.9rem}
+  .price{font-weight:800;color:var(--accent);font-size:1.05rem;letter-spacing:.5px}
+  .price small{color:var(--muted);font-weight:600;font-size:.76rem}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line)}
+  .mini-btn{
+    border:1.5px solid var(--line);background:#fff;color:var(--brand);border-radius:10px;
+    padding:.35rem .75rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:.22s;
+  }
+  .mini-btn:hover{border-color:var(--brand-3);background:#eff8f3}
+  .mini-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .empty-tip{display:none;grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+  /* ===== 优势 ===== */
+  .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-3);
+    border-radius:14px;padding:1.2rem 1.25rem;transition:transform .25s,box-shadow .25s;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+  .feature h3{font-size:1.05rem;color:var(--brand);margin-bottom:.4rem}
+  .feature p{font-size:.9rem;margin:0}
+  .feature .ico{font-size:1.4rem;display:block;margin-bottom:.4rem}
+
+  /* ===== 图文长栏 ===== */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .split.reverse .split-media{order:2}
+  .split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#e6f2ea}
+  .split-media img{width:100%;aspect-ratio:5/4;object-fit:cover}
+  .split-text h2{margin-bottom:.8rem}
+  .list-check li{position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.94rem}
+  .list-check li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--brand-3);font-weight:800;
+  }
+
+  /* ===== 时间线 ===== */
+  .timeline{display:grid;gap:.9rem}
+  .tl-item{
+    display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:1rem 1.2rem;transition:border-color .25s,box-shadow .25s;
+  }
+  .tl-item:hover{border-color:var(--brand-3);box-shadow:var(--shadow-sm)}
+  .tl-date{
+    font-weight:800;color:var(--brand);font-size:.86rem;white-space:nowrap;
+    background:#e8f5ee;border-radius:8px;padding:.2rem .6rem;height:fit-content;
+  }
+  .tl-item h3{font-size:1rem;margin-bottom:.25rem}
+  .tl-item p{font-size:.9rem;margin:0}
+
+  /* ===== FAQ ===== */
+  .faq{display:grid;gap:.7rem;max-width:900px;margin-inline:auto}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+    transition:border-color .25s,box-shadow .25s;
+  }
+  .faq details[open]{border-color:var(--brand-3);box-shadow:var(--shadow-sm)}
+  .faq summary{
+    cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--brand);list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.96rem;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .25s}
+  .faq details[open] summary::after{content:"－"}
+  .faq .faq-body{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+
+  /* ===== 行动区 ===== */
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand) 0%,#146341 55%,#1d7a4c 100%);
+    color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;margin:0 auto;
+    box-shadow:var(--shadow);
+  }
+  .cta-band h2{color:#fff}
+  .cta-band p{color:#d6ede0;max-width:56ch;margin-inline:auto}
+  .cta-band .btn-primary{background:var(--accent)}
+  .cta-band .btn-primary:hover{background:#c2741f}
+  .cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+  .cta-band .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+
+  /* ===== 页脚 ===== */
+  .site-footer{background:#0b3b28;color:#c7e0d3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.4rem)}
+  .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.6rem}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .site-footer a{color:#c7e0d3;font-size:.9rem;display:inline-block;padding:.16rem 0;transition:color .2s}
+  .site-footer a:hover{color:#ffd9a3}
+  .site-footer p{color:#9dc3ad;font-size:.88rem}
+  .footer-brand{font-weight:800;font-size:1.2rem;color:#fff;letter-spacing:1px;margin-bottom:.5rem}
+  .footer-bottom{
+    margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb6a1;
+  }
+
+  /* ===== 通用浮动组件 ===== */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  .to-top:hover{background:var(--brand-2)}
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+    background:#0b3b28;color:#eaf6f0;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;font-weight:600;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .28s,transform .28s;z-index:90;max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal{
+    position:fixed;inset:0;background:rgba(8,32,22,.55);display:none;
+    align-items:center;justify-content:center;padding:1rem;z-index:100;
+  }
+  .modal.open{display:flex}
+  .modal-panel{
+    background:#fff;border-radius:18px;padding:1.6rem;width:min(460px,100%);
+    box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .28s ease-out;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+  .modal-panel h3{color:var(--brand)}
+  .modal-panel label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-2);margin:.7rem 0 .3rem}
+  .modal-panel input,.modal-panel textarea{
+    width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font:inherit;font-size:.9rem;color:var(--ink);outline:none;
+  }
+  .modal-panel textarea{min-height:90px;resize:vertical}
+  .modal-panel input:focus,.modal-panel textarea:focus{border-color:var(--brand-3)}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero-figure img{aspect-ratio:16/9}
+    .split{grid-template-columns:1fr}
+    .split.reverse .split-media{order:0}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    .nav-panel{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);padding:.6rem 4vw 1rem;display:none;
+    }
+    .nav-panel.open{display:block}
+    .nav-list{flex-direction:column;align-items:stretch;gap:.15rem}
+    .nav-list a{padding:.7rem .9rem;display:block}
+    .nav-cta{width:100%;margin-top:.5rem;padding:.65rem}
+    .nav-bar{position:relative;flex-wrap:wrap}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{max-width:none;flex:1}
+    .filter-bar{gap:.45rem}
+    .footer-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:420px){
+    .stats{grid-template-columns:1fr}
+    .btn{width:100%;justify-content:center}
+    .cta-band .hero-actions,.cta-band .btn{width:auto}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="51瓜子网 首页">51瓜子网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navPanel">☰ 导航</button>
+    <nav class="nav-panel" id="navPanel" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top" class="nav-link">首页</a></li>
+        <li><a href="#quotes" class="nav-link">批发行情</a></li>
+        <li><a href="#supply" class="nav-link">产地直供</a></li>
+        <li><a href="#advantage" class="nav-link">采购保障</a></li>
+        <li><a href="#news" class="nav-link">行业资讯</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+      <button class="nav-cta" id="openInquiry">提交采购需求</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="tag">瓜子与休闲炒货采购平台</span>
+        <h1 id="hero-title">51瓜子网，让每一批瓜子都<span>看得见产地与行情</span></h1>
+        <p class="hero-lead">51瓜子网长期深耕瓜子供应链，整合内蒙古、新疆、甘肃等主产区的种植基地与炒货工厂，为商超、便利店、餐饮与团购渠道提供批发行情参考、现货报价与稳定履约。行情每日更新，报价透明，减少信息差。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quotes">查看今日批发行情</a>
+          <button class="btn btn-ghost" id="heroInquiry">提交采购需求</button>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>320+</b><span>合作种植基地与工厂</span></div>
+          <div class="stat" role="listitem"><b>6大</b><span>覆盖主产区的仓储节点</span></div>
+          <div class="stat" role="listitem"><b>18项</b><span>入库质检项目</span></div>
+          <div class="stat" role="listitem"><b>2h</b><span>行情报价响应时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.pexels.com/photos/4198015/pexels-photo-4198015.jpeg?auto=compress&cs=tinysrgb&w=1200"
+             alt="51瓜子网仓储中心内成袋堆放的优质葵花籽原料" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">到货即检 · 批号可溯 · 缺量包退</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 批发行情 ===== -->
+  <section id="quotes" class="alt-bg" aria-labelledby="quotes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Quotes</span>
+        <h2 id="quotes-title">51瓜子网批发行情：主要品类与现货参考</h2>
+        <p>以下为平台当日汇总的批发行情参考，覆盖葵花籽、南瓜籽、西瓜籽、松子及复合炒货。点击品类标签筛选，或输入品名快速查找；收藏后可随时回到本页查看。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="品类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="sunflower" aria-pressed="false">葵花籽</button>
+        <button class="chip" data-filter="pumpkin" aria-pressed="false">南瓜籽</button>
+        <button class="chip" data-filter="watermelon" aria-pressed="false">西瓜籽</button>
+        <button class="chip" data-filter="mix" aria-pressed="false">复合炒货</button>
+        <div class="search-box">
+          <label class="sr-only" for="quoteSearch">搜索瓜子品类</label>
+          <input id="quoteSearch" type="search" placeholder="搜索品名，如：原味葵花籽" autocomplete="off">
+          <button type="button" id="searchClear">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="quoteGrid">
+
+        <article class="card" data-cat="sunflower" data-name="原味葵花籽 363 规格">
+          <div class="card-media">
+            <img src="https://images.pexels.com/photos/4198015/pexels-photo-4198015.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="原味葵花籽363规格颗粒饱满的散装原料" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">葵花籽 · 内蒙古</span>
+            <h3>原味葵花籽 363 规格</h3>
+            <p>粒长均匀、壳薄仁香，适合商超散称与礼盒分装，平台常备现货。</p>
+            <div class="card-foot">
+              <span class="price">¥13.6 <small>/kg 起</small></span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sunflower" data-name="焦糖味葵花籽 精品小包装">
+          <div class="card-media">
+            <img src="https://images.pexels.com/photos/5691648/pexels-photo-5691648.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="焦糖味葵花籽精品小包装成品，适合便利店陈列" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">葵花籽 · 甘肃</span>
+            <h3>焦糖味葵花籽 精品小包装</h3>
+            <p>控温烘炒工艺，焦糖挂层均匀，适合便利店与社区团购渠道。</p>
+            <div class="card-foot">
+              <span class="price">¥15.2 <small>/kg 起</small></span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pumpkin" data-name="南瓜籽仁 一级精选">
+          <div class="card-media">
+            <img src="https://images.pexels.com/photos/6765802/pexels-photo-6765802.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="一级精选南瓜籽仁，色泽青绿颗粒完整" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">南瓜籽 · 新疆</span>
+            <h3>南瓜籽仁 一级精选</h3>
+            <p>色泽青绿、出仁率高，适合烘焙加工与坚果拼配原料使用。</p>
+            <div class="card-foot">
+              <span class="price">¥32.4 <small>/kg 起</small></span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="watermelon" data-name="大板西瓜籽 炒制级">
+          <div class="card-media">
+            <img src="https://images.pexels.com/photos/6679504/pexels-photo-6679504.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="大板西瓜籽炒制级原料，壳纹清晰饱满" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">西瓜籽 · 宁夏</span>
+            <h3>大板西瓜籽 炒制级</h3>
+            <p>板型规整、裂口率低，适合五香与奶香两种主流炒制风味。</p>
+            <div class="card-foot">
+              <span class="price">¥21.8 <small>/kg 起</small></span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mix" data-name="五香复合炒货拼配装">
+          <div class="card-media">
+            <img src="https://images.pexels.com/photos/4676643/pexels-photo-4676643.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="五香复合炒货拼配装，含葵花籽与西瓜籽混合" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">复合炒货 · 河北</span>
+            <h3>五香复合炒货拼配装</h3>
+            <p>多品类拼配、口味层次清晰，适合节庆礼盒与团购整箱发货。</p>
+            <div class="card-foot">
+              <span class="price">¥17.9 <small>/kg 起</small></span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mix" data-name="每日坚果炒货礼盒组货">
+          <div class="card-media">
+            <img src="https://images.pexels.com/photos/15980672/pexels-photo-15980672.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="每日坚果炒货礼盒组货成品，卡通小袋分装" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">复合炒货 · 组货</span>
+            <h3>每日坚果炒货礼盒组货</h3>
+            <p>支持按需定制配比与包装，最小起订量灵活，交期可控。</p>
+            <div class="card-foot">
+              <span class="price">¥24.5 <small>/kg 起</small></span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">没有找到匹配的品类，换个关键词试试，或直接提交采购需求由顾问跟进。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 产地直供 ===== -->
+  <section id="supply" aria-labelledby="supply-title">
+    <div class="wrap split">
+      <div class="split-text">
+        <span class="kicker">Origin</span>
+        <h2 id="supply-title">产地直供：把主产区的价格与品质直接交给采购方</h2>
+        <p>瓜子是一个对气候、晾晒与分选高度敏感的品类。51瓜子网与主产区合作社、炒货工厂建立长期直采关系，减少中间流转环节，让采购方既能拿到贴近产地的批发行情，也能在品质波动期获得稳定货源。</p>
+        <ul class="list-check">
+          <li>按产区、规格、含水率分级建档，报价与实物一一对应。</li>
+          <li>入库执行 18 项质检，包含杂质率、霉变粒与水分抽测。</li>
+          <li>支持整柜、拼柜与整箱混发，覆盖商超、餐饮、团购等多种起订量。</li>
+          <li>随货提供批次溯源码，扫描即可查看产区与检测记录。</li>
+        </ul>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给采购同事</button>
+        </div>
+      </div>
+      <figure class="split-media" style="margin:0">
+        <img src="https://images.pexels.com/photos/4210854/pexels-photo-4210854.jpeg?auto=compress&cs=tinysrgb&w=1000"
+             alt="瓜子主产区晾晒场，农户正在翻晒新收的葵花籽" loading="lazy" width="1000" height="800">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 采购保障 ===== -->
+  <section id="advantage" class="alt-bg" aria-labelledby="adv-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Service</span>
+        <h2 id="adv-title">51瓜子网为采购方提供的四项核心保障</h2>
+        <p>从行情判断到到货验收，平台把炒货采购中最容易出问题的环节逐一拆解，用标准化流程降低试错成本。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="ico" aria-hidden="true">📈</span>
+          <h3>行情先看再做决策</h3>
+          <p>每日汇总主产区收购价、加工费与运费变化，形成可对比的批发行情，避免凭感觉压货或错过窗口期。</p>
+        </div>
+        <div class="feature">
+          <span class="ico" aria-hidden="true">🧪</span>
+          <h3>入库质检18项</h3>
+          <p>水分、杂质、霉变粒、破损率逐批复检，检测结果随批次上传，可作为渠道验收依据。</p>
+        </div>
+        <div class="feature">
+          <span class="ico" aria-hidden="true">📦</span>
+          <h3>多仓调拨与稳定履约</h3>
+          <p>六大仓储节点就近发货，旺季提前锁量，减少因抢货造成的拖期与断供风险。</p>
+        </div>
+        <div class="feature">
+          <span class="ico" aria-hidden="true">🤝</span>
+          <h3>缺量包退与售后跟进</h3>
+          <p>到货复磅、缺量包退，异常批次由专属顾问在 24 小时内给出处理方案。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 行业资讯 ===== -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2 id="news-title">瓜子批发行情动态与采购观察</h2>
+        <p>平台持续跟踪产区天气、加工成本与渠道动销，输出对采购节奏有参考价值的观察记录。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="tl-date">12月18日</span>
+          <div>
+            <h3>内蒙古葵花籽收购价阶段性企稳</h3>
+            <p>随着晾晒进度推进，干度达标货源增多，363 规格的田间收购价趋于平稳，加工端议价空间收窄。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">12月10日</span>
+          <div>
+            <h3>节前备货启动，复合炒货组货订单上升</h3>
+            <p>商超渠道礼盒类需求提前释放，拼配装与每日坚果组合的询价量明显增加，建议采购方提前锁定包装与产能。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">11月26日</span>
+          <div>
+            <h3>南瓜籽仁出仁率分化，分级采购更划算</h3>
+            <p>不同批次之间出仁率差异拉大，按级采购并配合抽检，有助于控制整体原料成本。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">11月12日</span>
+          <div>
+            <h3>平台新增两处冷链暂存节点</h3>
+            <p>为提升高油脂品类的到货品质，51瓜子网在西北与华东各增设一处暂存节点，缩短中转时间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">采购常见问题</h2>
+        <p style="margin-inline:auto">关于批发行情、起订量、质检与配送的常见疑问，可直接展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>51瓜子网的批发行情多久更新一次？</summary>
+          <div class="faq-body">行情参考一般每日更新一次，遇到产区价格波动较大的时段会加更。页面展示的价格为参考区间，实际成交价需结合规格、湿度与数量确认。</div>
+        </details>
+        <details>
+          <summary>小批量采购可以合作吗？</summary>
+          <div class="faq-body">可以。平台支持整箱混发与拼柜，起订量按品类不同设置，社区团购与小型便利店渠道也能找到合适的发货方案。</div>
+        </details>
+        <details>
+          <summary>如何确认到货品质与采买数量一致？</summary>
+          <div class="faq-body">到货可复磅验收，并对照随货的批次检测单逐项核对；出现缺量或品质不符合约定的情况，由顾问跟进退补处理。</div>
+        </details>
+        <details>
+          <summary>支持定制包装与口味配比吗？</summary>
+          <div class="faq-body">复合炒货与礼盒类产品支持定制配比和包装形式，需提前沟通排期，通常建议在销售旺季前预留足够的加工与包装时间。</div>
+        </details>
+        <details>
+          <summary>如何获取更详细的产地信息？</summary>
+          <div class="faq-body">提交采购需求后，专属顾问会提供对应产区的基地情况、加工方式与近期走货记录，便于采购方做出判断。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section aria-labelledby="cta-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-title">让51瓜子网帮你把采购节奏稳住</h2>
+        <p>留下采购品类与大致数量，顾问会在工作时间内反馈可行方案与参考报价，帮助你在价格波动中做出更稳妥的决策。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="ctaInquiry" type="button">提交采购需求</button>
+          <a class="btn btn-ghost" href="#quotes">回看批发行情</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">51瓜子网</div>
+        <p>专注瓜子与休闲炒货的采购平台，提供批发行情、产地直供与全程质检服务，服务商超、便利店、餐饮及团购渠道。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#quotes">瓜子批发行情</a></li>
+          <li><a href="#supply">产地直供</a></li>
+          <li><a href="#advantage">采购保障</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="#top">工作日 09:00–18:00</a></li>
+          <li><a href="#top">批量采购需求受理</a></li>
+          <li><a href="#top">产地基地与工厂合作</a></li>
+          <li><a href="#top">质检与批次溯源咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51瓜子网 · 保留所有权利</span>
+      <span>行情参考，实际以确认单为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="inquiryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">提交采购需求</h3>
+    <p style="font-size:.88rem">填写后由采购顾问在工作时间内与你联系，信息仅用于本次报价沟通。</p>
+    <label for="inqName">称呼</label>
+    <input id="inqName" type="text" placeholder="如：张先生">
+    <label for="inqItem">意向品类</label>
+    <input id="inqItem" type="text" placeholder="如：原味葵花籽 363 规格">
+    <label for="inqNote">采购说明</label>
+    <textarea id="inqNote" placeholder="大概数量、交付时间、是否需要定制包装"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeModal" type="button">取消</button>
+      <button class="btn btn-primary" id="sendInquiry" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"51瓜子网",
+  "description":"51瓜子网是专注瓜子与休闲炒货的采购平台，提供瓜子批发行情、产地直供、团购组货与品质检测服务。",
+  "foundingDate":"2016",
+  "areaServed":"CN",
+  "url":"https://www.example.com/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51瓜子网",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "about":"瓜子批发行情与休闲炒货采购"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var navPanel = document.getElementById('navPanel');
+  navToggle.addEventListener('click', function(){
+    var open = navPanel.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  navPanel.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navPanel.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 品类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#quoteGrid .card'));
+  var searchInput = document.getElementById('quoteSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var matchCat = activeCat === 'all' || card.dataset.cat === activeCat;
+      var matchKw = !kw || card.dataset.name.toLowerCase().indexOf(kw) > -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchClear').addEventListener('click', function(){
+    applyFilter();
+    if(cards.filter(function(c){ return c.style.display !== 'none'; }).length === 0){
+      toast('未找到匹配品类，可尝试其他关键词');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，可在本页随时查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 & 分享 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可直接发送给采购同事');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'51瓜子网 · 瓜子批发行情', text:'51瓜子网提供瓜子批发行情与休闲炒货采购服务', url:window.location.href})
+        .catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('请使用地址栏链接分享给采购同事');
+    }
+  });
+
+  /* 需求弹窗 */
+  var modal = document.getElementById('inquiryModal');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('inqName').focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  ['openInquiry','heroInquiry','ctaInquiry'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.addEventListener('click', openModal);
+  });
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  document.getElementById('sendInquiry').addEventListener('click', function(){
+    var name = document.getElementById('inqName').value.trim();
+    var item = document.getElementById('inqItem').value.trim();
+    if(!name || !item){
+      toast('请填写称呼与意向品类，便于顾问联系');
+      return;
+    }
+    closeModal();
+    document.getElementById('inqName').value = '';
+    document.getElementById('inqItem').value = '';
+    document.getElementById('inqNote').value = '';
+    toast('需求已提交，采购顾问将尽快与你联系');
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScroll(){
+    var y = window.scrollY;
+    toTop.classList.toggle('show', y > 420);
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop - 120 <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>

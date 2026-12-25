@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原神同人总站_二次元同人作品聚合平台_原神同人创作社区</title>
+<meta name="description" content="原神同人总站是面向旅行者的同人作品聚合平台，收录原神同人小说、插画、手书与COS图集，提供更新榜与创作指引，汇聚各地同好共建。">
+<meta name="keywords" content="原神同人总站,原神同人,二次元同人社区,同人插画,同人小说,原神同人作品">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.genshin-doujin.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="原神同人总站_二次元同人作品聚合平台_原神同人创作社区">
+<meta property="og:description" content="原神同人总站收录原神同人小说、插画、手书与COS图集，持续更新月度精选与创作指引。">
+<meta property="og:image" content="https://api.tf.qq.com/ai-image/transparent/wish/2000/2000/image?content=genshin-inspired-fantasy-world-illustration-stylized-anime&size=1k&transparent=false">
+<style>
+:root{
+  --primary:#3a4a8c;
+  --primary-deep:#232f63;
+  --accent:#c9a24a;
+  --accent-soft:#f2e3bd;
+  --ink:#1d2233;
+  --ink-soft:#4a5170;
+  --line:#dfe3f0;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,47,99,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:800;letter-spacing:.01em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,252,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:900;font-size:clamp(1.05rem,1rem + .5vw,1.3rem);
+  color:var(--primary-deep);letter-spacing:.02em;white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--primary),#6d7fd6 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(58,74,140,.32);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  width:46px;height:40px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;color:var(--primary-deep);font-size:1.15rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;align-items:center;margin-left:auto}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e7ecfb;color:var(--primary-deep)}
+.nav a.is-active{background:var(--primary);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#26305f 0%,#3a4a8c 45%,#5d6db8 100%);
+  color:#eef1fb;
+  padding:clamp(2.4rem,5vw,4.4rem) 0 clamp(2.6rem,5vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:46vw;height:46vw;
+  background:radial-gradient(circle at 40% 40%,rgba(201,162,74,.35),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{
+  font-size:clamp(1.75rem,1.2rem + 2.4vw,2.9rem);
+  color:#fff;margin-bottom:.7rem;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:clamp(.98rem,.92rem + .4vw,1.12rem);color:#d7defa;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#2a2100;box-shadow:0 8px 20px rgba(201,162,74,.35)}
+.btn-primary:hover{background:#e0b95c}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef1fb;border-color:rgba(255,255,255,.38)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem}
+.hero-stats div{font-size:.86rem;color:#c4cdf3}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:900;letter-spacing:.01em}
+.hero-figure{
+  border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 24px 60px rgba(12,18,50,.45);
+  background:#1f2750;
+}
+.hero-figure img{aspect-ratio:1/1;object-fit:cover}
+.hero-figure figcaption{
+  font-size:.78rem;color:#c9d2f5;padding:.6rem .9rem;background:rgba(16,22,54,.6);
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--primary);background:#e8ecfb;padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.4rem,1.1rem + 1.4vw,2rem);color:var(--primary-deep)}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.band{background:#fff;border-block:1px solid var(--line)}
+
+/* filters */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  padding:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 260px;min-width:0}
+.search-box input{
+  width:100%;padding:.62rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfcff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(58,74,140,.16)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.86rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary-deep)}
+.tag-btn[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem}
+.result-hint strong{color:var(--primary-deep)}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* card grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:0 18px 40px rgba(35,47,99,.16);border-color:#c8d1f0;
+}
+.card-thumb{position:relative;overflow:hidden;background:#eef1fa}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(35,47,99,.86);color:#fff;
+  font-size:.74rem;font-weight:800;padding:.22rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--primary-deep);margin-bottom:.45rem}
+.card-meta{font-size:.8rem;color:#7b83a4;margin-bottom:.55rem}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem;flex:1}
+.card-foot{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.36rem .78rem;border-radius:999px;border:1px solid var(--line);
+  background:#fbfcff;color:var(--ink-soft);font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-deep);background:#eef2ff}
+.mini-btn.is-liked{background:#fdeaea;border-color:#f3b4b4;color:#c33a3a}
+.mini-btn.is-saved{background:#eef7ea;border-color:#b9dcab;color:#3d7a35}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.split-figure img{aspect-ratio:4/3;object-fit:cover}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.85rem;color:var(--ink-soft);
+}
+.checklist li::before{
+  content:"✦";position:absolute;left:0;top:0;color:var(--accent);font-size:1rem;
+}
+.checklist strong{color:var(--primary-deep)}
+
+/* columns */
+.cols{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .25s,border-color .25s;
+}
+.panel:hover{transform:translateY(-4px);border-color:#c8d1f0}
+.panel h3{font-size:1.05rem;color:var(--primary-deep);display:flex;align-items:center;gap:.5rem}
+.panel h3 span{
+  width:26px;height:26px;border-radius:8px;background:#e8ecfb;color:var(--primary);
+  display:grid;place-items:center;font-size:.82rem;flex:0 0 auto;
+}
+.panel p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.6rem}
+.panel ul li{font-size:.9rem;color:var(--ink-soft);padding-left:1rem;position:relative}
+.panel ul li::before{content:"·";position:absolute;left:0;color:var(--primary);font-weight:900}
+
+/* steps */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--primary);
+  border-radius:14px;padding:1.15rem 1.25rem;counter-increment:s;
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);
+  font-size:.82rem;font-weight:900;color:var(--accent);letter-spacing:.1em;display:block;margin-bottom:.3rem;
+}
+.step h4{font-size:1rem;color:var(--primary-deep);margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{max-width:820px;margin-inline:auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--primary-deep);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6f8ff}
+.faq-q .icon{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#e8ecfb;color:var(--primary);
+  display:grid;place-items:center;font-size:.9rem;transition:transform .25s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(150deg,#232f63,#3a4a8c 70%);
+  color:#eef1fb;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+  box-shadow:0 22px 50px rgba(35,47,99,.28);
+}
+.cta h2{color:#fff;margin-bottom:.4rem;font-size:clamp(1.3rem,1.1rem + 1vw,1.8rem)}
+.cta p{color:#cdd6f6;margin:0;max-width:46ch;font-size:.96rem}
+
+/* footer */
+.site-footer{background:#1b2246;color:#b9c2e4;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2.4rem,5vw,4rem)}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.96rem;margin-bottom:.7rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{font-size:.9rem;margin-bottom:.42rem}
+.footer-brand p{font-size:.9rem;max-width:34ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8f9bc4;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2246;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:700;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:200;box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--primary-deep);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.1rem 1rem;
+    gap:.15rem;display:none;box-shadow:0 14px 30px rgba(35,47,99,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .header-bar{position:relative}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.25rem}
+  .cta{flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="原神同人总站 首页">
+      <span class="logo-mark" aria-hidden="true">原</span>
+      <span>原神同人总站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#works">作品总览</a>
+      <a href="#feature">编辑精选</a>
+      <a href="#channels">频道专栏</a>
+      <a href="#guide">创作指引</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">入驻共建</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">原神同人总站：把旅行者们的 <em>同人作品</em> 收藏成一座城</h1>
+        <p class="hero-lead">原神同人总站是一个专注原神同人领域的作品聚合平台，收录同人小说、插画、手书、漫画分镜与COS图集。我们不做简单的搬运，而是为每一件原神同人作品补全标签、作者署名与产地信息，让读者在三次点击内找到想看的题材，让创作者在第一次投稿时就被认真对待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览同人作品库</a>
+          <a class="btn btn-ghost" href="#guide">查看创作指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong>已收录同人作品</div>
+          <div><strong>3,460</strong>在册同人创作者</div>
+          <div><strong>28</strong>细分题材频道</div>
+          <div><strong>每周</strong>两次榜单更新</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://api.tf.qq.com/ai-image/transparent/wish/2000/2000/image?content=genshin-inspired-fantasy-world-illustration-stylized-anime&size=1k&transparent=false" width="1000" height="1000" alt="原神同人总站首页主视觉：以提瓦特幻想风格绘制的同人插画，展现旅行者与幻想城市的夜景" loading="eager" decoding="async">
+        <figcaption>原神同人总站主视觉 · 幻想都市同人插画选题</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品总览</span>
+        <h2 id="worksTitle">原神同人作品实时检索</h2>
+        <p>按题材筛选或直接输入关键词，原神同人总站会即时呈现匹配结果。每张卡片都标注作品类型、作者、更新状态与读者互动数据。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索原神同人作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品名、作者或题材，例如：璃月 / COS / 手书" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="小说" aria-pressed="false">同人小说</button>
+          <button class="tag-btn" data-tag="插画" aria-pressed="false">同人插画</button>
+          <button class="tag-btn" data-tag="手书" aria-pressed="false">手书动画</button>
+          <button class="tag-btn" data-tag="COS" aria-pressed="false">COS图集</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint">当前展示 <strong>6</strong> 件原神同人作品</p>
+
+      <div class="grid" id="workGrid">
+
+        <article class="card" data-tag="小说" data-keywords="璃月 折戟 长夜 群像">
+          <div class="card-thumb">
+            <img src="https://api.tf.qq.com/ai-image/transparent/wish/1200/800/image?content=anime-style-fantasy-portrait-with-lantern-night-city&size=1k&transparent=false" alt="同人小说《璃月折戟》封面插画：夜色中的港口与悬挂灯笼的街巷" loading="lazy" decoding="async">
+            <span class="card-badge">同人小说</span>
+          </div>
+          <div class="card-body">
+            <h3>璃月折戟·长夜群像</h3>
+            <p class="card-meta">作者 砚泊 · 连载中 · 已更 42 章</p>
+            <p>以璃月港的夜班巡守为切口，写市井烟火背后的暗线交易。全书采用多视角交替叙事，人物性格贴合原作设定，细节考据扎实，适合偏爱剧情向同人的读者。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="326" aria-pressed="false">♡ <span>326</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="插画" data-keywords="雪山 雪境 光影 冬日">
+          <div class="card-thumb">
+            <img src="https://api.tf.qq.com/ai-image/transparent/wish/1200/800/image?content=anime-style-snow-mountain-landscape-illustration-soft-light&size=1k&transparent=false" alt="同人插画《雪境之上》画面：雪线之上的山脊与斜射的晨光" loading="lazy" decoding="async">
+            <span class="card-badge">同人插画</span>
+          </div>
+          <div class="card-body">
+            <h3>雪境之上·冬日光影组</h3>
+            <p class="card-meta">作者 酥山 · 6 幅套图 · 已完结</p>
+            <p>一组以雪原为主题的质感练习，强调雪面反光与远景空气透视。附完整上色过程与笔刷参数，是原神同人插画学习者可以直接拆解临摹的范例。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="214" aria-pressed="false">♡ <span>214</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手书" data-keywords="手书 动画 分镜 音乐">
+          <div class="card-thumb">
+            <img src="https://api.tf.qq.com/ai-image/transparent/wish/1200/800/image?content=anime-style-dynamic-battle-scene-storyboard-art&size=1k&transparent=false" alt="手书作品《十二帧的风》分镜拼图：动态出战场景的线稿与色稿" loading="lazy" decoding="async">
+            <span class="card-badge">手书动画</span>
+          </div>
+          <div class="card-body">
+            <h3>十二帧的风·手书分镜</h3>
+            <p class="card-meta">作者 阿遥 · 时长 2′18″ · 已完结</p>
+            <p>用十二张关键分镜讲完一次风起时的奔赴。节奏卡点明确，转场依靠色彩而非特效，在社区内被多次引用为新手手书结构的参考样本。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="481" aria-pressed="false">♡ <span>481</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="COS" data-keywords="COS 图集 服饰 妆造">
+          <div class="card-thumb">
+            <img src="https://api.tf.qq.com/ai-image/transparent/wish/1200/800/image?content=anime-style-costume-traditional-fabric-detail-photo&size=1k&transparent=false" alt="COS图集《织物考》细节照片：传统织锦服饰的刺绣纹样与收边工艺" loading="lazy" decoding="async">
+            <span class="card-badge">COS图集</span>
+          </div>
+          <div class="card-body">
+            <h3>织物考·服饰细节全记录</h3>
+            <p class="card-meta">作者 木木奈 · 24 张 · 已完结</p>
+            <p>不追求大场景，只拍布料。把织锦纹样、盘扣、收边和妆面全部放大展示，并附材料清单与打样周期，为同人COS的服饰还原提供可直接抄作业的参考。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="298" aria-pressed="false">♡ <span>298</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="插画" data-keywords="幻想都市 夜景 暖光 剪影">
+          <div class="card-thumb">
+            <img src="https://api.tf.qq.com/ai-image/transparent/wish/1200/800/image?content=anime-style-city-night-lantern-warm-glow&size=1k&transparent=false" alt="同人插画《暖光城市》画面：夜幕下楼宇轮廓与街道暖色灯光" loading="lazy" decoding="async">
+            <span class="card-badge">同人插画</span>
+          </div>
+          <div class="card-body">
+            <h3>暖光城市·夜行系列</h3>
+            <p class="card-meta">作者 鹿鸣 · 4 幅套图 · 连载中</p>
+            <p>以城市夜景为共同母题的一组实验性插画，尝试用大面积深蓝与少量暖黄对冲情绪。画面留白多，叙事克制，适合作为原神同人插画选题会上的风格参照。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="176" aria-pressed="false">♡ <span>176</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="小说" data-keywords="日常 群像 短篇 配角">
+          <div class="card-thumb">
+            <img src="https://api.tf.qq.com/ai-image/transparent/wish/1200/800/image?content=anime-style-cozy-marketplace-afternoon-scene&size=1k&transparent=false" alt="同人小说《市集午后》配图：午后市集摊位与昏黄光影" loading="lazy" decoding="async">
+            <span class="card-badge">同人小说</span>
+          </div>
+          <div class="card-body">
+            <h3>市集午后·配角短篇集</h3>
+            <p class="card-meta">作者 半盏茶 · 短篇集 · 已完结</p>
+            <p>专门写原作里只出现几面的配角：摊主、船工、随队记录者。八篇独立故事共用一条市集街作为舞台，把原神同人最容易被忽略的日常感写足。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="143" aria-pressed="false">♡ <span>143</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的原神同人作品，试试更短的关键词，或切换题材标签。</p>
+    </div>
+  </section>
+
+  <section class="band" id="feature" aria-labelledby="featureTitle">
+    <div class="wrap split">
+      <figure class="split-figure">
+        <img src="https://api.tf.qq.com/ai-image/transparent/wish/1400/1050/image?content=anime-style-character-sketch-process-three-stages&size=1k&transparent=false" alt="原神同人总站编辑精选栏目配图：角色草稿到成稿的三阶段绘制过程" loading="lazy" decoding="async">
+      </figure>
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">编辑精选</span>
+          <h2 id="featureTitle">为什么值得把作品放在这里</h2>
+          <p>同人作品的价值往往被平台的算法流量抹平。原神同人总站用编辑流程替代部分推荐逻辑，让每一件投稿都被完整读完。</p>
+        </div>
+        <ul class="checklist">
+          <li><strong>人工初筛，拒绝空壳条目。</strong>每件作品入库前由编辑通读或通看一遍，补全角色、地区、题材、完成度四类标签，读者不需要靠猜测判断内容。</li>
+          <li><strong>完整署名与版本记录。</strong>同人作品常有多版修订，我们保留版本时间线，让读者看到作者从草稿到成稿的变化轨迹。</li>
+          <li><strong>创作者可见数据。</strong>阅读时长、收藏留存与追更转化对作者开放，帮助判断哪些同人题材真正被需要。</li>
+          <li><strong>尊重边界与规范。</strong>投稿前需确认素材来源与二创授权口径，涉及原作设定的改动会在条目页显式标注，避免误读。</li>
+          <li><strong>长期可访问。</strong>作品链接采用稳定地址，不因榜单变化失效，适合被引用进同人作品讨论与创作笔记。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">频道专栏</span>
+        <h2 id="channelsTitle">原神同人题材的分层结构</h2>
+        <p>原创角色的同人创作天然带有题材倾向。我们把原神同人总站的内容整理成四个互相咬合的频道，方便读者按情绪而不是按热度挑选。</p>
+      </div>
+      <div class="cols">
+        <div class="panel">
+          <h3><span>01</span>剧情向长文</h3>
+          <p>以璃月、雪原、沙漠、旧城为舞台的长篇叙事，偏重世界观的延展与群像关系。</p>
+          <ul>
+            <li>章节结构与世界观考据并重</li>
+            <li>常见于连载同人与系列短篇</li>
+            <li>读者更看重逻辑连贯与人物一致</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3><span>02</span>视觉与图像</h3>
+          <p>插画、质感练习、角色设定图与摄影向COS图集，共同构成平台最活跃的视觉频道。</p>
+          <ul>
+            <li>强调光源、材质与画面留白</li>
+            <li>套图形式便于横向比较</li>
+            <li>过程稿比成图更受学习者欢迎</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3><span>03</span>动态手书</h3>
+          <p>以分镜与卡点为核心的短视频类同人，用有限帧数完成情绪表达。</p>
+          <ul>
+            <li>分镜结构大于作画精度</li>
+            <li>音乐与画面节奏需提前对齐</li>
+            <li>适合初学者作为第一件完整作品</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3><span>04</span>日常与短篇</h3>
+          <p>写给配角和街边场景的小故事，体量轻、情绪温，是原神同人里留存率最高的一类。</p>
+          <ul>
+            <li>单篇可独立阅读</li>
+            <li>适合碎片时间浏览</li>
+            <li>常被读者收藏后反复重读</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作指引</span>
+        <h2 id="guideTitle">第一次在原神同人总站投稿</h2>
+        <p>同人创作最怕的不是没人看，而是不知道从哪里开始。下面的四步流程覆盖了从选题到上线的主要节点。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h4>确定选题边界</h4>
+          <p>先想清楚作品属于原创设定延展还是原作情节补完。前者需要在条目页标注自设角色，后者需要说明所依据的剧情阶段，避免读者误判时间线。</p>
+        </div>
+        <div class="step">
+          <h4>准备素材与署名</h4>
+          <p>整理成图、过程稿或章节文本，确认素材来源。使用自制素材、公有素材或已获授权的素材时请一并说明，编辑会在入库时核验。</p>
+        </div>
+        <div class="step">
+          <h4>填写完整标签</h4>
+          <p>题材、地区、角色、完成度四类标签越完整，被检索到的概率越高。很多优质原神同人作品没被看见，仅仅因为只填了一个主标签。</p>
+        </div>
+        <div class="step">
+          <h4>上线后的迭代</h4>
+          <p>作品上线后可追加版本更新，旧版本会保留在时间线里。读者收藏与追更数据会同步回作者后台，帮助决定是否继续同一题材系列。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区观察</span>
+        <h2 id="voiceTitle">创作者与读者的真实反馈</h2>
+        <p>我们会在每季度回顾一次社区声音，把散落的经验整理成可复用的判断依据。</p>
+      </div>
+      <div class="cols">
+        <div class="panel">
+          <h3>关于题材选择</h3>
+          <p>去年的数据显示，日常短篇的平均完读率高于长篇连载约三成，但长篇带来的稳定追更读者更难流失。两类作品并不冲突，很多作者的路径是先短篇建立信任，再进入长篇。</p>
+        </div>
+        <div class="panel">
+          <h3>关于画面密度</h3>
+          <p>视觉频道里，带过程稿的作品平均收藏率比纯成图高出约四成。读者收藏的往往不是一张好看的图，而是一套可以反复研究的做法。</p>
+        </div>
+        <div class="panel">
+          <h3>关于COS还原</h3>
+          <p>COS图集的评论里，服饰细节被提及的次数远高于摆姿与妆容。把布料、绣纹、配饰讲清楚的图集，更容易被后来的同好当作检索材料长期引用。</p>
+        </div>
+        <div class="panel">
+          <h3>关于互动质量</h3>
+          <p>点赞是瞬时行为，收藏更接近认可。总站把两者的变化都做了可见反馈，并鼓励读者在收藏前先读完再判断，让数据更接近真实评价。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于原神同人总站的十个疑问</h2>
+        <p>以下问答整理自投稿审核与读者咨询中反复出现的问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">原神同人总站收录哪些类型的作品？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">目前覆盖同人小说、插画与套图、手书动画、漫画分镜、COS图集与周边设计稿六类。文字与图像类作品支持版本更新，动态类作品需要提供可访问的播放链接。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿需要经过审核吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">需要。编辑会在提交后的三个工作日内完成初筛，主要核对署名信息、素材来源与标签完整性。审核不通过的条目会附带具体修改建议，可直接补充后重新提交。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">原创自设角色可以投稿吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以，但需要在标题或条目页明确标注自设或原创设定，并说明与原作世界观的关系。标注清楚的自设同人作品在站内受到与正剧同人等量的展示机会。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品可以下架或修改吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">作者随时可以申请修改描述、更换封面或在后台提交下架请求。下架后条目不再对外展示，但版本记录会为作者保留三个月，方便后续恢复或迁移。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么我的作品开始被推荐？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">推荐来自两部分：编辑精选与读者行为。编辑精选看完成度与看点，读者行为主要看读完比例、收藏留存与追更转化。仅有高点赞但完读率低的条目通常不会进入首页。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内数据对作者开放到什么程度？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">作者后台可以看到阅读量、完读率、收藏数、追更数与来源渠道分布，数据按日更新。涉及具体读者身份的信息不会向作者开放，也不会对外提供。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">版权归属如何界定？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">作品著作权归创作者所有，总站仅获得站内展示与非商业延展的许可。原作相关的二创授权口径以官方公开规范为准，涉及素材使用的争议入口可向编辑反馈。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以转载站内作品到其他平台吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以，但需保留作者署名与原始链接，不得改动作品内容或去除水印。若原作者在条目页声明不得转载，则以作者声明为优先。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端浏览体验如何？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面采用响应式布局，图片按容器等比缩放，窄屏下导航折叠为菜单按钮。检索与筛选在移动端同样可用，结果即时刷新，不依赖页面刷新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样联系编辑团队？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以通过页面底部的联系方式提交投稿咨询、版权问题或栏目建议。反馈通常会在两个工作日内得到回应，涉及审核结果的咨询请附上条目编号。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">把你的原神同人作品放进这座城</h2>
+          <p>无论是一张练习稿、一段手书分镜还是一篇只有配角的故事，只要完成度高、标注清楚，就值得被认真收录。原神同人总站等待下一位创作者。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn btn-primary" id="copyLink">复制本站链接</button>
+          <a class="btn btn-ghost" href="#guide">了解投稿流程</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>原神同人总站</h4>
+        <p>专注原神同人作品聚合与展示的平台，为旅行者提供可检索、可署名、可长期访问的同人内容。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#works">作品总览</a></li>
+          <li><a href="#feature">编辑精选</a></li>
+          <li><a href="#channels">频道专栏</a></li>
+          <li><a href="#guide">创作指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>频道入口</h4>
+        <ul>
+          <li><a href="#works">原神同人小说</a></li>
+          <li><a href="#works">原神同人插画</a></li>
+          <li><a href="#works">原神手书动画</a></li>
+          <li><a href="#works">原神COS图集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 原神同人总站 · 同人作品著作权归各创作者所有</span>
+      <span>站内收录内容以二创规范为前提，仅供交流与展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "原神同人总站",
+      "alternateName": "原神同人作品聚合平台",
+      "url": "https://www.genshin-doujin.example/",
+      "description": "原神同人总站是面向旅行者的同人作品聚合平台，收录原神同人小说、插画、手书与COS图集，提供更新榜与创作指引。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.genshin-doujin.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "原神同人总站",
+      "url": "https://www.genshin-doujin.example/",
+      "description": "专注原神同人领域的作品聚合平台，提供人工初筛、完整署名与创作者数据反馈。",
+      "foundingDate": "2021"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "原神同人总站收录哪些类型的作品？",
+          "acceptedAnswer": {"@type": "Answer", "text": "覆盖同人小说、插画与套图、手书动画、漫画分镜、COS图集与周边设计稿六类。"}
+        },
+        {
+          "@type": "Question",
+          "name": "投稿需要经过审核吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "需要，编辑会在提交后的三个工作日内完成初筛，核对署名、素材来源与标签完整性。"}
+        },
+        {
+          "@type": "Question",
+          "name": "版权归属如何界定？",
+          "acceptedAnswer": {"@type": "Answer", "text": "作品著作权归创作者所有，总站仅获得站内展示与非商业延展的许可。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var tagOk = (activeTag === 'all' || tag === activeTag);
+      var kwOk = (!kw || text.indexOf(kw) > -1);
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultHint.innerHTML = '当前展示 <strong>' + shown + '</strong> 件原神同人作品';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = btn.querySelector('span');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-liked');
+        num.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-liked');
+        num.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>

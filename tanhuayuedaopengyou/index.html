@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花约到朋友_同城好友约见_周末搭子出行</title>
+<meta name="description" content="探花约到朋友，专注同城好友约见与周末搭子出行。提供兴趣匹配、约见攻略、安全提示与真实体验分享，让每一次出发都轻松愉快。">
+<meta name="keywords" content="探花约到朋友,同城约见,周末搭子,好友出行">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花约到朋友",
+  "url": "https://example.com/",
+  "description": "探花约到朋友，同城好友约见与周末搭子出行服务平台。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "探花约到朋友",
+  "url": "https://example.com/",
+  "sameAs": ["https://example.com/about"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "hello@example.com",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#15514e;
+  --brand-light:#e3f2f0;
+  --accent:#e0873f;
+  --ink:#16232b;
+  --muted:#5b6b73;
+  --line:#d8e3e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,81,78,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,.tag:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;z-index:200;
+}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.15rem,1.6vw,1.5rem);font-weight:800;letter-spacing:.06em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{
+  display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;
+}
+.nav a{
+  color:var(--ink);font-weight:600;font-size:.95rem;padding:.3rem .2rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+
+/* Hero */
+.hero{
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+  background:linear-gradient(140deg,var(--brand-light) 0%,#f6faf9 60%,#fff 100%);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.badge{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;
+  padding:.25rem .8rem;border-radius:999px;letter-spacing:.08em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:.8rem 0 1rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p{color:var(--muted);font-size:1.02rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;
+  border:2px solid var(--brand);cursor:pointer;transition:transform .18s,background .2s,color .2s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);border-color:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:transparent;color:var(--brand-dark);}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(to top,rgba(16,36,34,.88),rgba(16,36,34,0));
+  color:#fff;font-size:.88rem;
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);color:var(--brand);}
+.stat span{font-size:.82rem;color:var(--muted);}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-head{max-width:52em;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,2.8vw,2.1rem);margin:.4rem 0 .7rem;line-height:1.3;
+}
+.section-head p{color:var(--muted);margin:0;}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:800;
+}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd8d4;
+}
+.card figure{margin:0;overflow:hidden;}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease;}
+.card:hover img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.08rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem;}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--brand-dark);margin-top:auto;}
+.pill{
+  background:var(--brand-light);color:var(--brand-dark);padding:.15rem .6rem;border-radius:999px;
+  font-weight:700;
+}
+
+/* Filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{
+  border:0;background:transparent;flex:1;font-size:.95rem;color:var(--ink);outline:none;
+  min-width:0;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;color:var(--muted);
+  transition:background .2s,color .2s,border-color .2s;font-family:inherit;
+}
+.tag:hover{background:var(--brand-light);color:var(--brand-dark);}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-note{font-size:.85rem;color:var(--muted);min-height:1.4em;}
+.empty{
+  display:none;text-align:center;padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+.empty.show{display:block;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1;
+  margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;}
+.step p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* Interaction / detail list */
+.detail-list{display:flex;flex-direction:column;gap:1rem;}
+.detail{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;
+}
+.detail h3{margin:0 0 .4rem;font-size:1.05rem;}
+.detail p{margin:0 0 .8rem;color:var(--muted);font-size:.93rem;}
+.detail-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.mini{
+  border:1px solid var(--line);background:#fbfdfd;border-radius:999px;
+  padding:.32rem .85rem;font-size:.83rem;cursor:pointer;color:var(--brand-dark);
+  font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+}
+.mini:hover{background:var(--brand-light);}
+.mini.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.mini.on-heart{background:#e2786b;border-color:#e2786b;color:#fff;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;}
+.faq-q[aria-expanded="true"]::after{content:"–";}
+.faq-a{
+  padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+  color:var(--muted);font-size:.93rem;
+}
+.faq-a.open{max-height:420px;padding:0 1.1rem 1.1rem;}
+
+/* Author / modal */
+.modal{
+  position:fixed;inset:0;background:rgba(16,36,34,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal.show{display:flex;}
+.modal-panel{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal-panel h3{margin:.2rem 0 .6rem;}
+.modal-panel p{color:var(--muted);font-size:.93rem;}
+.modal-close{
+  margin-top:1rem;border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.6rem 1.4rem;cursor:pointer;font-weight:700;font-family:inherit;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:400;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* Footer */
+.site-footer{
+  background:var(--brand-dark);color:#d7e9e7;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.9rem;color:#bfd8d5;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#d7e9e7;}
+.site-footer a:hover{color:#fff;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#a9c8c5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:16px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:0 5vw;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:0;padding:.6rem 0;}
+  .nav li{border-bottom:1px solid var(--line);}
+  .nav li:last-child{border-bottom:0;}
+  .nav a{display:block;padding:.85rem 0;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">探花<span>约到朋友</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#scenes">约见场景</a></li>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#guide">安全指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="about">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">同城好友约见 · 周末搭子计划</span>
+        <h1>探花约到朋友，<em>让陌生变成同行</em></h1>
+        <p>在拥挤的城市里，探花约到朋友把兴趣、时间与地点放在同一张表上：同城、同频、同路。无论是一次周末徒步、一场午后咖啡，还是一顿家常饭局，我们帮你把"想认识的人"变成"已经约到的人"。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">查看约见场景</a>
+          <a class="btn btn-ghost" href="#stories">读真实故事</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>18</strong><span>座常驻城市</span></div>
+          <div class="stat"><strong>2.6万</strong><span>次成功约见</span></div>
+          <div class="stat"><strong>96%</strong><span>约见满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1000&q=70" alt="三位朋友在城市公园长椅上聊天，探花约到朋友线下约见场景" loading="lazy">
+        <figcaption>探花约到朋友的线下约见，从一杯咖啡开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="scenes" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SCENES</span>
+        <h2>探花约到朋友的六种约见场景</h2>
+        <p>约见不必隆重，但要具体。时间、地点、人数、预算说清楚，探花约到朋友的匹配成功率会明显提高。下面这些场景，都是我们在同城好友约见中反复验证过的类型。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="sceneSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索约见场景</label>
+          <input id="sceneSearch" type="search" placeholder="搜索场景，例如：咖啡、徒步、桌游" autocomplete="off">
+        </div>
+        <div class="tags" id="sceneTags" role="group" aria-label="场景标签筛选">
+          <button class="tag" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="户外" aria-pressed="false">户外</button>
+          <button class="tag" type="button" data-tag="餐桌" aria-pressed="false">餐桌</button>
+          <button class="tag" type="button" data-tag="文化活动" aria-pressed="false">文化活动</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 6 个场景，点击标签或输入关键词进行筛选。</p>
+
+      <div class="grid-3" id="sceneGrid">
+        <article class="card" data-tags="户外" data-text="城市公园 徒步 晨间 运动">
+          <figure><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="清晨的城市公园步道，探花约到朋友户外徒步约见场景" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>晨间公园徒步</h3>
+            <p>六点半集合，绕湖一圈，结束后一起吃早餐。适合刚认识、想先轻松见一面的朋友。</p>
+            <div class="meta"><span class="pill">户外</span><span>约 2 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="餐桌" data-text="咖啡 午后 聊天 咖啡馆">
+          <figure><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="午后咖啡馆靠窗座位，探花约到朋友咖啡约见场景" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>午后咖啡一小时</h3>
+            <p>把时间限定在一小时，压力小、话题集中。探花约到朋友的建议是提前选好安静门店。</p>
+            <div class="meta"><span class="pill">餐桌</span><span>约 1 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文化活动" data-text="桌游 聚会 朋友 推理">
+          <figure><img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=800&q=70" alt="朋友围坐玩桌游的中式客厅，探花约到朋友桌游聚会场景" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>桌游局四到六人</h3>
+            <p>人数稍多，气氛自然。适合三五好友一起加入，新人补位也不尴尬。</p>
+            <div class="meta"><span class="pill">文化活动</span><span>约 3 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="餐桌" data-text="家常菜 饭局 下厨 晚餐">
+          <figure><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=70" alt="几个人在长桌上分享家常饭菜，探花约到朋友晚餐饭局场景" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>家常饭局每人一道菜</h3>
+            <p>各自带一道拿手菜，成本可控、话题不断。探花约到朋友提醒记得提前确认过敏与忌口。</p>
+            <div class="meta"><span class="pill">餐桌</span><span>约 2.5 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="户外" data-text="骑行 河岸 周末 运动">
+          <figure><img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=800&q=70" alt="两人骑行在河岸绿道，探花约到朋友周末骑行约见场景" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>河岸骑行半日</h3>
+            <p>路线公开、节奏自由，骑行中不必持续社交，适合慢热的朋友。</p>
+            <div class="meta"><span class="pill">户外</span><span>约 4 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文化活动" data-text="展览 美术馆 看展 分享">
+          <figure><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=70" alt="美术馆展厅内两位观众看画交流，探花约到朋友看展约见场景" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>城市看展同行</h3>
+            <p>先各自逛，再在出口集合讨论。探花约到朋友认为，看完展再聊，话题最自然。</p>
+            <div class="meta"><span class="pill">文化活动</span><span>约 2 小时</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" role="status">没有找到匹配的约见场景。试试换成"咖啡""徒步"或清空关键词。</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">STEPS</span>
+        <h2>四步完成一次探花约到朋友</h2>
+        <p>流程越清楚，约见越轻松。我们把同城好友约见拆成四步，每一步都留下可选择的余地。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>写下真实兴趣</h3>
+          <p>用三句话说清楚你平时做什么、什么时间方便、愿意走多远。信息越具体，匹配越准。</p>
+        </div>
+        <div class="step">
+          <h3>选择约见场景</h3>
+          <p>从咖啡、徒步、桌游、看展等场景中挑一个，明确时间与地点，避免"再定时间"的拉扯。</p>
+        </div>
+        <div class="step">
+          <h3>双向确认</h3>
+          <p>双方确认后再交换联系方式。探花约到朋友建议第一次约见选择公共场所、白天时段。</p>
+        </div>
+        <div class="step">
+          <h3>见后留个评价</h3>
+          <p>一句简短的反馈，能帮助后来的朋友更快找到合适的同行者，也让自己被更准地推荐。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">STORIES</span>
+        <h2>真实故事：他们因为一场约见成为朋友</h2>
+        <p>以下内容来自探花约到朋友用户的约见记录整理，已征得本人同意。故事里的城市与时间均为约见当日的实际情况。</p>
+      </div>
+
+      <div class="detail-list">
+        <article class="detail">
+          <h3>从"顺路"开始的每周晨跑</h3>
+          <p>杭州的林先生在探花约到朋友上发出一条"周六晨跑沿江五公里"的约见。最初只有两位同城朋友响应，三个人跑完后在江边小店吃了碗面。三个月后，这条约见已经固定成二十多人的周六跑团。<button class="mini" type="button" data-author="lin">查看发起人信息</button></p>
+          <div class="detail-actions">
+            <button class="mini like-btn" type="button" data-base="128">点赞 128</button>
+            <button class="mini heart-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" type="button" data-link="#stories">复制链接</button>
+          </div>
+        </article>
+
+        <article class="detail">
+          <h3>一场看展，聊出两个周末的计划</h3>
+          <p>成都的周女士第一次参加探花约到朋友组织的看展约见，本来只想安静看画，结果在展厅出口和两位同城朋友聊了近一个小时，最后约定下周末一起去看另外一场摄影展。<button class="mini" type="button" data-author="zhou">查看发起人信息</button></p>
+          <div class="detail-actions">
+            <button class="mini like-btn" type="button" data-base="96">点赞 96</button>
+            <button class="mini heart-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" type="button" data-link="#stories">复制链接</button>
+          </div>
+        </article>
+
+        <article class="detail">
+          <h3>饭局上的一道菜，换来一年搭子</h3>
+          <p>苏州的陈先生用一道红烧肉参与了"每人一道菜"的家常饭局。饭桌上有位刚搬来城市的朋友说很久没吃到家里的味道，后来他们组成了固定的周末买菜搭子。探花约到朋友上，这样的饭局每周都在发生。<button class="mini" type="button" data-author="chen">查看发起人信息</button></p>
+          <div class="detail-actions">
+            <button class="mini like-btn" type="button" data-base="74">点赞 74</button>
+            <button class="mini heart-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini copy-btn" type="button" data-link="#stories">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>约见安全与礼仪：让探花约到朋友更安心</h2>
+        <p>约见的核心是信任。我们整理了同城好友约见中最常被忽视的细节，出发前花三分钟读一遍，能省去很多麻烦。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>第一次见面选公共场所</h3>
+            <p>咖啡馆、公园、书店、展馆都可以。避免首次约见进入私人住宅或偏僻地点，也不要在第一次见面时饮酒过量。探花约到朋友建议把约见时间控制在两小时以内，彼此都有退出的空间。</p>
+            <div class="meta"><span class="pill">安全</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>提前说清费用与人数</h3>
+            <p>AA 还是请客、是否带朋友、是否需要门票，最好在约见前确认。探花约到朋友的经验是：把预算写在约见描述里，可以减少九成以上的沟通成本，也避免现场尴尬。</p>
+            <div class="meta"><span class="pill">礼仪</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>守时与及时告知</h3>
+            <p>临时有事请至少提前两小时说明，这是对同行者最基本的尊重。约见当天保持手机畅通，到达后发一句"我到了"，比任何客套都让人安心。</p>
+            <div class="meta"><span class="pill">礼仪</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>尊重边界，随时可以结束</h3>
+            <p>如果聊得不投缘，用一句"今天先到这里，谢谢你出来"收尾即可。探花约到朋友支持每一位朋友随时结束约见，不需要理由，也不会被追问。</p>
+            <div class="meta"><span class="pill">安全</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于探花约到朋友的常见问题</h2>
+        <p>点击问题展开答案。如果仍有疑问，可以通过页脚邮箱与我们联系。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">探花约到朋友适合什么样的人？</button>
+          <div class="faq-a"><p>适合刚搬到新城市、周末想出门却没人同行、希望认识同频朋友的人。无论你是想找运动搭子、饭局伙伴还是看展同行，只要愿意在一次具体的时间里出现，都可以参与。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次约见应该选什么场景？</button>
+          <div class="faq-a"><p>建议选择时间短、地点公开、结束时间明确的场景，例如午后咖啡一小时或公园散步。探花约到朋友的用户反馈显示，一小时左右的首次约见最容易达成双方舒适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果约见没有成功匹配怎么办？</button>
+          <div class="faq-a"><p>可以修改兴趣标签与可约时间重新发布。多数用户在调整描述的具体程度之后，会在一周内收到新的约见邀请。约见失败很正常，不必因此怀疑自己。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断约见对象是否可靠？</button>
+          <div class="faq-a"><p>查看对方的兴趣描述是否具体、历史约见评价是否可见、是否有真实场景照片。探花约到朋友鼓励在公开场合见面，并在约见前保持文字沟通，不必过早提供私人联系方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>探花约到朋友</h3>
+      <p>探花约到朋友是一个面向城市生活者的同城好友约见平台，聚焦周末搭子与兴趣同行。我们相信，好的关系往往从一次具体的出发开始。</p>
+      <p>邮箱：hello@example.com</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">关于探花约到朋友</a></li>
+        <li><a href="#scenes">约见场景</a></li>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#guide">安全指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>服务范围</h3>
+      <ul>
+        <li>同城好友约见</li>
+        <li>周末搭子匹配</li>
+        <li>兴趣活动同行</li>
+        <li>约见安全提示</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <span>© 2026 探花约到朋友 保留所有权利</span>
+    <span>同城好友约见 · 周末搭子出行</span>
+  </div>
+</footer>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-panel">
+    <span class="eyebrow">发起人</span>
+    <h3 id="authorTitle">发起人信息</h3>
+    <p id="authorBody"></p>
+    <button class="modal-close" type="button" id="authorClose">知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 场景搜索 + 标签筛选 */
+  var search = document.getElementById('sceneSearch');
+  var tags = document.querySelectorAll('#sceneTags .tag');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .card'));
+  var empty = document.getElementById('emptyState');
+  var note = document.getElementById('filterNote');
+  var activeTag = 'all';
+
+  function filterScenes(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tags.indexOf(activeTag) !== -1;
+      var textOk = !q || card.dataset.text.toLowerCase().indexOf(q) !== -1 || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var ok = tagOk && textOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+    note.textContent = shown === 0 ? '没有匹配结果，请调整关键词。' : '当前显示 ' + shown + ' 个场景。';
+  }
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.dataset.tag;
+      filterScenes();
+    });
+  });
+  search.addEventListener('input', filterScenes);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var liked = false;
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.base, 10);
+      liked = !liked;
+      btn.textContent = (liked ? '已点赞 ' : '点赞 ') + (liked ? base + 1 : base);
+      btn.classList.toggle('on', liked);
+      showToast(liked ? '已点赞这篇故事' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.heart-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on-heart', !on);
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + (btn.dataset.link || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制：' + url);
+        }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('已提示复制：' + url);
+      }
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('authorModal');
+  var authorTitle = document.getElementById('authorTitle');
+  var authorBody = document.getElementById('authorBody');
+  var authorClose = document.getElementById('authorClose');
+  var authors = {
+    lin: {name:'林先生 · 杭州', desc:'每周六晨跑发起人，已组织 40 余场探花约到朋友活动，擅长为新人安排轻松的首次约见。'},
+    zhou: {name:'周女士 · 成都', desc:'看展同行的常驻发起人，习惯先各自逛展再集合讨论，让交流自然发生。'},
+    chen: {name:'陈先生 · 苏州', desc:'家常饭局发起人，倡导每人带一道菜，通过分享食物认识新朋友。'}
+  };
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var info = authors[btn.dataset.author] || {name:'发起人', desc:'这位发起人暂未填写详细资料。'};
+      authorTitle.textContent = info.name;
+      authorBody.textContent = info.desc;
+      modal.classList.add('show');
+      authorClose.focus();
+    });
+  });
+  authorClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

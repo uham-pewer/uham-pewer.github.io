@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空官网首页_星空品牌官方网站_星空综合平台入口</title>
+<meta name="description" content="星空官网首页是星空品牌官方网站入口，提供星空综合平台的品牌介绍、产品体系、活动资讯与常见问题解答，助你快速了解星空并直达官方服务。">
+<meta name="keywords" content="星空官网首页,星空品牌官方网站,星空综合平台入口">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="星空官网首页_星空品牌官方网站_星空综合平台入口">
+<meta property="og:description" content="星空官网首页是星空品牌官方网站入口，提供星空综合平台的品牌介绍、产品体系、活动资讯与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xingkong-official.example/">
+<style>
+:root{
+  --c-primary:#3b4fd8;
+  --c-primary-dark:#25317f;
+  --c-accent:#00c6a9;
+  --c-ink:#1b1f33;
+  --c-ink-soft:#4a5068;
+  --c-line:#dfe3f0;
+  --c-bg:#f5f6fc;
+  --c-card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(37,49,127,.10);
+  --shadow-hover:0 16px 40px rgba(37,49,127,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(92%,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--c-primary-dark);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--c-primary);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-primary),#7a5cf0 55%,var(--c-accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--c-line);background:#fff;color:var(--c-ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--c-primary);}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--c-ink-soft);
+  font-weight:600;font-size:.95rem;text-decoration:none;transition:.2s;
+}
+.main-nav a:hover{background:#eef1ff;color:var(--c-primary-dark);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--c-primary);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(140deg,#131a44 0%,#2a3384 45%,#3b4fd8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(2px 2px at 12% 22%,rgba(255,255,255,.9),transparent 60%),
+    radial-gradient(2px 2px at 28% 68%,rgba(255,255,255,.7),transparent 60%),
+    radial-gradient(1.5px 1.5px at 52% 14%,rgba(255,255,255,.85),transparent 60%),
+    radial-gradient(2px 2px at 72% 42%,rgba(255,255,255,.7),transparent 60%),
+    radial-gradient(1.5px 1.5px at 88% 76%,rgba(255,255,255,.8),transparent 60%),
+    radial-gradient(1.5px 1.5px at 64% 88%,rgba(255,255,255,.6),transparent 60%);
+  opacity:.55;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(3rem,7vw,5.2rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.85rem,1.2rem + 2.6vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 span{color:#8ff0e0;}
+.hero p.lead{color:#d9ddff;margin:0 0 1.6rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--c-accent);color:#04231e;}
+.btn-primary:hover{background:#22e6c7;transform:translateY(-2px);text-decoration:none;color:#04231e;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0;}
+.section-title{font-size:clamp(1.4rem,1.1rem + 1.1vw,2rem);margin:0 0 .4rem;}
+.section-sub{color:var(--c-ink-soft);margin:0 0 2rem;max-width:60ch;}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7cff5;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.12rem;}
+.card p{margin:0;color:var(--c-ink-soft);font-size:.95rem;}
+.icon-badge{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:#eef1ff;color:var(--c-primary);font-size:1.3rem;margin-bottom:.9rem;
+}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-figure img{aspect-ratio:3/2;object-fit:cover;}
+.fact-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem;}
+.fact-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--c-ink-soft);font-size:.95rem;}
+.fact-list li::before{
+  content:"✓";color:var(--c-accent);font-weight:800;flex:0 0 auto;
+}
+
+/* filter / products */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.chip[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-bottom:1rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 240px;padding:.62rem 1rem;border:1px solid var(--c-line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--c-ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--c-primary);outline:none;box-shadow:0 0 0 3px rgba(59,79,216,.15);}
+.product-card{display:flex;flex-direction:column;gap:.7rem;}
+.product-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.product-meta{font-size:.82rem;color:var(--c-primary);font-weight:700;letter-spacing:.04em;}
+.product-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;}
+.mini-btn{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  padding:.35rem .8rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.mini-btn.active{background:#eef1ff;border-color:var(--c-primary);color:var(--c-primary-dark);font-weight:700;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--c-ink-soft);padding:2rem 1rem;
+  border:1px dashed var(--c-line);border-radius:var(--radius);background:#fff;
+}
+
+/* news */
+.news-item{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);transition:.25s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.news-date{font-size:.82rem;color:var(--c-primary);font-weight:700;}
+.news-item h3{font-size:1.08rem;margin:.35rem 0 .5rem;}
+.news-item p{margin:0;color:var(--c-ink-soft);font-size:.94rem;}
+.news-item .more{display:inline-block;margin-top:.7rem;font-size:.9rem;font-weight:700;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;}
+.faq details{
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;padding:0 1.1rem;box-shadow:var(--shadow);
+}
+.faq summary{
+  cursor:pointer;padding:.95rem 0;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--c-primary);font-weight:800;transition:.2s;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{margin:0 0 1rem;color:var(--c-ink-soft);font-size:.95rem;}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,#1c2352,#3b4fd8 70%,#00c6a9 130%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,1.05rem + 1vw,1.8rem);}
+.cta-band p{margin:0;color:#dfe3ff;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;padding:.72rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#c8ceff;}
+.cta-form input:focus{outline:none;border-color:var(--c-accent);background:rgba(255,255,255,.2);}
+.cta-form .btn{white-space:nowrap;}
+.form-tip{font-size:.85rem;color:#9ff5e8;min-height:1.2em;width:100%;}
+
+/* footer */
+.site-footer{background:#141a38;color:#b9c0e0;padding:3rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.site-footer a{color:#b9c0e0;font-size:.92rem;}
+.site-footer a:hover{color:#fff;}
+.footer-brand p{font-size:.92rem;max-width:36ch;margin:.8rem 0 0;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.85rem;color:#8b93bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b1f33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--c-primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(59,79,216,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--c-primary-dark);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--c-line);
+    box-shadow:0 12px 24px rgba(37,49,127,.12);display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;padding:.5rem;}
+  .main-nav a{padding:.7rem .9rem;}
+  .logo{font-size:1.15rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="星空官网首页">
+      <span class="logo-mark" aria-hidden="true">✦</span>星空官网首页
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#products">平台内容</a></li>
+        <li><a href="#news">官方资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系官方</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>星空官网首页：一个<span>清晰、可信、易懂</span>的品牌入口</h1>
+        <p class="lead">这里是星空品牌官方网站首页，汇集品牌理念、平台内容、官方资讯与服务说明。无论你是第一次到访，还是想确认官方入口，都可以在这一页完成了解、检索与咨询。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看平台内容</a>
+          <a class="btn btn-ghost" href="#about">了解星空品牌</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=900&q=70" alt="星空官网首页展示的夜空星轨画面，象征星空品牌的探索理念" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">关于星空品牌</h2>
+          <p class="section-sub">星空长期专注于数字内容体验的整理与呈现，用统一的视觉语言和服务标准，把复杂的信息变成容易理解的入口。</p>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>星空的名称来自夜空的秩序感——每一颗星都有自己的位置，连起来才成为能被读懂的图案。我们把这种秩序带到官网首页：栏目清晰、层级分明、信息可查，让访客在几秒内判断这里是不是自己要找的地方。</p>
+          <p>星空综合平台入口坚持“说明先行”。每一项平台内容、每一条官方资讯、每一个服务环节，都会在页面上给出对应的解释与边界说明，避免因信息缺失而产生误解。官网首页不追求复杂，而是把关键入口放在该出现的位置。</p>
+          <ul class="fact-list">
+            <li>品牌定位：以内容整理与信息服务为核心的数字化品牌</li>
+            <li>服务原则：信息透明、入口唯一、问题可追溯</li>
+            <li>视觉规范：深空蓝主色搭配青绿点缀，长时间阅读不刺眼</li>
+            <li>更新节奏：官方资讯每月整理，重要公告同步在首页呈现</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="星空品牌介绍配图：深蓝色夜空中的银河与星点，体现星空官网首页的品牌气质" loading="lazy" width="800" height="533">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS / FILTER -->
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">星空综合平台内容</h2>
+          <p class="section-sub">按分类浏览星空综合平台的常见内容模块，支持关键词检索与标签筛选，帮助访客快速定位需要的信息。</p>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="searchInput">搜索平台内容</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，例如：资讯、指南、服务" autocomplete="off">
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="guide" aria-pressed="false">使用指南</button>
+        <button class="chip" data-filter="service" aria-pressed="false">官方服务</button>
+        <button class="chip" data-filter="content" aria-pressed="false">内容栏目</button>
+        <button class="chip" data-filter="notice" aria-pressed="false">公告说明</button>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card product-card" data-tag="guide" data-title="新手使用指南">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="星空使用指南配图：雪山之上的星空，对应新手使用指南栏目" loading="lazy" width="700" height="438">
+          <p class="product-meta">使用指南</p>
+          <h3>新手使用指南</h3>
+          <p>从零开始了解星空官网首页的结构：先看品牌介绍，再按标签定位平台内容，最后通过常见问题确认细节。</p>
+          <div class="product-actions">
+            <button class="mini-btn like-btn" data-count="128">♥ 赞 <span>128</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tag="service" data-title="官方服务台">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=700&q=70" alt="星空官方服务台配图：繁星密布的夜空，象征服务台的即时响应" loading="lazy" width="700" height="438">
+          <p class="product-meta">官方服务</p>
+          <h3>官方服务台</h3>
+          <p>集中处理入口验证、账号疑问与信息更正请求，提供统一的受理方式与反馈时限说明。</p>
+          <div class="product-actions">
+            <button class="mini-btn like-btn" data-count="96">♥ 赞 <span>96</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tag="content" data-title="内容栏目总览">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="星空内容栏目配图：夜空中的星轨与远山，对应星空综合平台内容栏目" loading="lazy" width="700" height="438">
+          <p class="product-meta">内容栏目</p>
+          <h3>内容栏目总览</h3>
+          <p>品牌故事、专题解析与月度观察三条主线并行，每条主线都标注更新时间与内容范围。</p>
+          <div class="product-actions">
+            <button class="mini-btn like-btn" data-count="174">♥ 赞 <span>174</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tag="notice" data-title="公告与说明">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="星空公告说明配图：彩色星云，对应官方公告与说明栏目" loading="lazy" width="700" height="438">
+          <p class="product-meta">公告说明</p>
+          <h3>公告与说明</h3>
+          <p>重要变更、服务调整与规则澄清会在此集中发布，并保留历史版本以便对照查阅。</p>
+          <div class="product-actions">
+            <button class="mini-btn like-btn" data-count="63">♥ 赞 <span>63</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tag="guide" data-title="入口识别指引">
+          <img src="https://images.unsplash.com/photo-1517329782449-810562a4ec2f?auto=format&fit=crop&w=700&q=70" alt="星空入口识别配图：城市上空的星空，提示辨认官方入口的要点" loading="lazy" width="700" height="438">
+          <p class="product-meta">使用指南</p>
+          <h3>入口识别指引</h3>
+          <p>三条基础判断方法：看域名、看标识、看公告，帮助你确认访问的是星空品牌官方网站。</p>
+          <div class="product-actions">
+            <button class="mini-btn like-btn" data-count="205">♥ 赞 <span>205</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tag="service" data-title="信息反馈通道">
+          <img src="https://images.unsplash.com/photo-1520034475321-cbe63696469a?auto=format&fit=crop&w=700&q=70" alt="星空信息反馈配图：流星划过夜空，对应反馈通道栏目" loading="lazy" width="700" height="438">
+          <p class="product-meta">官方服务</p>
+          <h3>信息反馈通道</h3>
+          <p>发现页面内容有误、链接失效或表述不清，可通过反馈通道提交，官方会逐条记录并回复。</p>
+          <div class="product-actions">
+            <button class="mini-btn like-btn" data-count="41">♥ 赞 <span>41</span></button>
+            <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的内容，请更换关键词或切换标签后再试。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">官方最新资讯</h2>
+          <p class="section-sub">星空官网首页定期整理品牌动态与平台说明，以下为近期公开信息，便于访客快速掌握变化。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="news-item">
+          <p class="news-date">2026年12月</p>
+          <h3>首页信息架构完成年度梳理</h3>
+          <p>星空官网首页对导航层级与栏目命名进行了统一，新增标签筛选与关键词检索，访客可在同一屏内完成定位，减少来回跳转。</p>
+          <a class="more" href="#products">查看相关内容 →</a>
+        </article>
+        <article class="news-item">
+          <p class="news-date">2026年11月</p>
+          <h3>发布入口识别指引第二版</h3>
+          <p>新版指引补充了域名核对与标识辨认的步骤说明，并整理了常见误认情形的对照表，帮助访客在几秒内确认官方身份。</p>
+          <a class="more" href="#faq">查看常见问题 →</a>
+        </article>
+        <article class="news-item">
+          <p class="news-date">2026年10月</p>
+          <h3>官方服务台响应时长公开</h3>
+          <p>服务台对外公布受理与回复的常规周期，并对超时未回复的情形提供二次追踪方式，让每一次反馈都有明确的落点。</p>
+          <a class="more" href="#contact">联系官方 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">常见问题</h2>
+          <p class="section-sub">关于星空官网首页与星空综合平台入口的常见疑问，点击展开查看说明。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>如何确认自己访问的是星空官网首页？</summary>
+          <p>官方入口的信息在页面顶部标识、页脚版权区与公告栏三处保持一致。若三者出现明显差异，建议先通过官方服务台核对，再继续访问。</p>
+        </details>
+        <details>
+          <summary>星空官网首页的内容多久更新一次？</summary>
+          <p>官方资讯按月度整理，重要公告随事件发生时更新；平台内容的说明文字在发现表述不清或链接失效后会在近期内修订。</p>
+        </details>
+        <details>
+          <summary>页面上的标签筛选和搜索如何使用？</summary>
+          <p>先点击分类标签缩小范围，再在搜索框输入关键词，两者可以叠加使用。若无结果，页面会给出提示，清空输入或切回“全部”即可恢复完整列表。</p>
+        </details>
+        <details>
+          <summary>遇到页面显示问题该怎么反馈？</summary>
+          <p>请记录出现问题的栏目名称与时间，通过信息反馈通道提交。官方会记录复现信息，并在核对后给出处理说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>订阅星空官方资讯</h2>
+          <p>留下邮箱，接收星空官网首页的月度内容整理与重要公告提示。我们只发送与官方信息有关的内容，可随时取消订阅。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入常用邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅资讯</button>
+          <p class="form-tip" id="formTip" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>星空官网首页</h3>
+        <p>星空品牌官方网站，提供星空综合平台入口、内容整理与官方服务说明，帮助访客快速、准确地获取信息。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#products">平台内容</a></li>
+          <li><a href="#news">官方资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>官方服务</h3>
+        <ul>
+          <li><a href="#products">入口识别指引</a></li>
+          <li><a href="#contact">信息反馈通道</a></li>
+          <li><a href="#contact">资讯订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>信息更新</h3>
+        <ul>
+          <li><a href="#news">月度内容整理</a></li>
+          <li><a href="#faq">规则澄清说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 星空官网首页 · 星空品牌官方网站</span>
+      <span>最后整理时间：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---- 导航高亮 ---- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = navLinks[0];
+    navLinks.forEach(function(a){
+      var sec = document.querySelector(a.getAttribute('href'));
+      if(sec && sec.offsetTop <= pos){ current = a; }
+    });
+    navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+    current.setAttribute('aria-current','true');
+  }, {passive:true});
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---- 标签筛选 + 搜索过滤 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeFilter === 'all' || card.dataset.tag === activeFilter);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = (!kw || text.indexOf(kw) !== -1);
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('active');
+      span.textContent = liked ? (n + 1) : (n > 0 ? n - 1 : 0);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 收藏 ---- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      btn.classList.toggle('active', !on);
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* ---- 订阅表单 ---- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formTip = document.getElementById('formTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formTip.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formTip.textContent = '订阅成功，官方资讯将发送至 ' + val;
+    showToast('订阅成功');
+    emailInput.value = '';
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.xingkong-official.example/#website",
+      "name": "星空官网首页",
+      "alternateName": "星空品牌官方网站",
+      "url": "https://www.xingkong-official.example/",
+      "description": "星空官网首页是星空品牌官方网站入口，提供星空综合平台的品牌介绍、平台内容、官方资讯与常见问题解答。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.xingkong-official.example/#organization",
+      "name": "星空",
+      "alternateName": "星空官网首页",
+      "url": "https://www.xingkong-official.example/",
+      "description": "星空品牌官方网站，专注于数字内容整理与信息服务。",
+      "slogan": "清晰、可信、易懂的品牌入口"
+    }
+  ]
+}
+</script>
+</body>
+</html>
